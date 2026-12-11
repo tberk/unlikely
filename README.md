@@ -2,7 +2,6 @@
 
 <p>
   <a href="https://chromewebstore.google.com/detail/unlikely-unlike-all-tweet/fpclmjagabhijjgopboehemekoalbbfm"><img alt="Chrome Web Store version" src="https://img.shields.io/chrome-web-store/v/fpclmjagabhijjgopboehemekoalbbfm?label=Chrome%20Web%20Store&logo=googlechrome&logoColor=white"></a>
-  <a href="https://chromewebstore.google.com/detail/unlikely-unlike-all-tweet/fpclmjagabhijjgopboehemekoalbbfm"><img alt="Chrome Web Store users" src="https://img.shields.io/chrome-web-store/users/fpclmjagabhijjgopboehemekoalbbfm?label=users"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
 
