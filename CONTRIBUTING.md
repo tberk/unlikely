@@ -71,4 +71,5 @@ To preview the popup in a normal tab, serve the repo root (`python3 -m http.serv
 1. Bump `version` in `manifest.json`.
 2. `./scripts/package.sh` builds `dist/unlikely-<version>.zip` (manifest, `src/`, `icons/` only).
 3. Upload the zip in the Chrome Web Store developer dashboard. Listing text, permission justifications and privacy answers are in [store/LISTING.md](store/LISTING.md).
-4. If the popup changed, re-render the screenshots with `./store/render.sh` (needs Chrome or Edge).
+4. Attach the same zip to the GitHub release: `gh release upload v<version> dist/unlikely-<version>.zip`.
+5. If the popup changed, re-render the screenshots with `./store/render.sh` (needs Chrome or Edge).
