@@ -24,7 +24,7 @@ To load it from source instead, see [CONTRIBUTING.md](CONTRIBUTING.md).
 2. Click the Unlikely icon and press **Start**.
 3. Close the popup if you like. A small pill in the bottom-left corner of the page shows progress and has a **Stop** button.
 
-Keep the tab open. It can be in the background, but Chrome slows background tabs down.
+Keep the tab open. It can be in the background.
 
 If X rate-limits you, Unlikely pauses (2 minutes at first, up to 30) and resumes on its own.
 

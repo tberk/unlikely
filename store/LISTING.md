@@ -57,7 +57,7 @@ Will my account get banned?
 Unlikely clicks the same unlike buttons you would, at a pace you choose, and backs off when X rate-limits it. Still, automating actions may be against X's terms, so use it on your own account at your own risk.
 
 Can I keep using my browser while it runs?
-Yes. Keep the X tab open; it can be in the background, though Chrome may slow background tabs down.
+Yes. Keep the X tab open; it can be in the background.
 
 Unlikely is an independent open-source project and is not affiliated with, endorsed by, or sponsored by X Corp. "X" and "Twitter" are trademarks of X Corp., used here only to describe what the extension works with.
 ```

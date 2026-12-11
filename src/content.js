@@ -18,7 +18,39 @@
   const MAX_TWEET_FAILS = 3; // failed attempts on one tweet before it's left alone
   const MAX_LOAD_FAILS = 3; // reloads in a row where the timeline never rendered => give up
 
-  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  // Chrome throttles timers in hidden tabs, down to one a minute after a while.
+  // While hidden, also ask the service worker (not throttled) to wake us; the
+  // local timer stays as a fallback in case the worker can't be reached.
+  let timerPort = null;
+  let lastTick = 0;
+  const ticks = new Map();
+
+  function timer() {
+    if (!timerPort) {
+      timerPort = chrome.runtime.connect({ name: 'timer' });
+      timerPort.onMessage.addListener(({ id }) => ticks.get(id)?.());
+      timerPort.onDisconnect.addListener(() => (timerPort = null));
+    }
+    return timerPort;
+  }
+
+  const sleep = (ms) =>
+    new Promise((resolve) => {
+      const id = ++lastTick;
+      const done = () => {
+        clearTimeout(local);
+        ticks.delete(id);
+        resolve();
+      };
+      const local = setTimeout(done, ms);
+      if (!document.hidden) return;
+      try {
+        ticks.set(id, done);
+        timer().postMessage({ id, ms });
+      } catch {
+        timerPort = null;
+      }
+    });
   const jitter = (ms) => Math.round(ms * (0.75 + Math.random() * 0.5));
   const isLikesPage = () => /\/likes\/?$/.test(location.pathname);
   const testid = (el) => el.getAttribute('data-testid');
@@ -164,7 +196,7 @@
   }
 
   async function removeLike({ btn, ghost }, my) {
-    btn.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    btn.scrollIntoView({ block: 'center', behavior: document.hidden ? 'instant' : 'smooth' });
     if (!(await wait(jitter(300), my))) return false;
     if (ghost) {
       // Re-like then unlike so X actually drops it from the list.
