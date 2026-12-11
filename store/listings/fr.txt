@@ -1,0 +1,41 @@
+Unlikely retire automatiquement tous vos J’aime sur X (Twitter). Ouvrez votre page J’aime, appuyez sur Démarrer et laissez-le faire. Il retire le J’aime de chaque tweet que vous avez aimé, un par un, jusqu’à ce que votre onglet J’aime soit vide.
+
+Que vous vouliez repartir de zéro, faire le ménage dans un ancien compte ou simplement ne plus afficher des années de J’aime publiquement, Unlikely est le moyen le plus rapide de retirer vos J’aime en masse, sans cliquer à la main sur des milliers de cœurs.
+
+COMMENT ÇA MARCHE
+1. Allez sur votre page J’aime sur x.com (la fenêtre de l’extension propose un bouton « Ouvrir mes J’aime »).
+2. Cliquez sur l’icône d’Unlikely et appuyez sur Démarrer.
+3. Fermez la fenêtre si vous le souhaitez. Une petite pastille de progression dans le coin de la page indique combien de J’aime ont été retirés et propose un bouton Arrêter.
+
+FONCTIONNALITÉS
+• Tout retirer d’un coup : supprime tous vos J’aime sur X / Twitter, pas seulement ceux affichés à l’écran. Unlikely fait défiler et recharge la page tout seul pour venir à bout de milliers de J’aime.
+• Gère les limites de X pour vous : si X commence à refuser les retraits, Unlikely fait une pause (2 minutes, puis 4, 8… jusqu’à 30) et reprend tout seul.
+• Retire les J’aime « fantômes » : d’anciens tweets aimés qui s’affichent avec un cœur vide mais comptent encore dans vos J’aime. Unlikely les aime de nouveau puis retire aussitôt le J’aime pour qu’ils disparaissent vraiment.
+• Trois vitesses : Prudent, Normal et Rapide. Plus c’est lent, moins X impose de limites.
+• Arrêter après N J’aime : vous voulez seulement retirer vos 500 derniers J’aime ? Fixez une limite.
+• Compteur en direct pour la session en cours, et un total cumulé.
+• Fonctionne dans Chrome, Brave, Edge et les autres navigateurs basés sur Chromium.
+
+CONFIDENTIEL PAR CONCEPTION
+• Pas de connexion, pas de clé d’API X, pas de mot de passe. Il fonctionne dans votre propre onglet, avec la session que vous avez déjà ouverte.
+• Aucune collecte de données, aucune statistique, aucun pistage, aucune publicité. Rien n’est envoyé à un serveur.
+• Ne s’exécute que sur x.com et twitter.com.
+• Gratuit et open source. Lisez le code ou signalez un problème sur GitHub : https://github.com/tberk/unlikely
+
+FAQ
+Comment supprimer tous mes J’aime sur Twitter / X d’un coup ?
+X ne propose aucun bouton pour cela. Installez Unlikely, ouvrez votre page J’aime et appuyez sur Démarrer. Il retire les J’aime à votre place jusqu’à ce qu’il n’en reste plus.
+
+Est-ce que cela supprime mes tweets ou mes retweets ?
+Non. Unlikely retire uniquement les J’aime. Vos posts, réponses, reposts et signets restent intacts.
+
+Mon profil affiche encore un nombre de J’aime. Pourquoi ?
+Le compteur de X est souvent en retard et inclut les J’aime fantômes. Activez « Retirer aussi les J’aime fantômes » dans les Paramètres et relancez.
+
+Mon compte risque-t-il d’être suspendu ?
+Unlikely clique sur les mêmes boutons que vous, au rythme que vous choisissez, et ralentit quand X impose des limites. Cela dit, automatiser des actions peut être contraire aux conditions d’utilisation de X : utilisez-le sur votre propre compte et à vos risques.
+
+Puis-je continuer à utiliser mon navigateur pendant ce temps ?
+Oui. Gardez l’onglet X ouvert ; il peut rester en arrière-plan.
+
+Unlikely est un projet open source indépendant, qui n’est ni affilié à X Corp., ni approuvé ou sponsorisé par X Corp. « X » et « Twitter » sont des marques de X Corp., utilisées ici uniquement pour indiquer le service avec lequel l’extension fonctionne.

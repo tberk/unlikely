@@ -1,0 +1,41 @@
+Unlikely menghapus semua suka kamu di X (Twitter) secara otomatis. Buka halaman suka kamu, tekan Mulai, lalu tinggalkan saja. Unlikely membatalkan suka di setiap tweet yang pernah kamu sukai, satu per satu, sampai tab suka kamu kosong.
+
+Entah kamu ingin memulai dari nol, merapikan akun lama, atau sekadar tidak ingin suka bertahun-tahun terpampang untuk publik, Unlikely adalah cara tercepat untuk membatalkan suka secara massal tanpa harus mengeklik ribuan ikon hati satu per satu.
+
+CARA KERJANYA
+1. Buka halaman suka kamu di x.com (popup-nya punya tombol "Buka suka saya").
+2. Klik ikon Unlikely dan tekan Mulai.
+3. Tutup popup-nya jika mau. Penanda kecil di pojok halaman menunjukkan berapa suka yang sudah dihapus dan punya tombol Berhenti.
+
+FITUR
+• Batalkan semua suka sekaligus: menghapus semua suka X / Twitter kamu, bukan hanya yang terlihat di layar. Unlikely menggulir dan memuat ulang halaman sendiri agar terus berjalan melewati ribuan suka.
+• Menangani batasan X untukmu: jika X mulai menolak pembatalan suka, Unlikely berhenti sejenak (2 menit, lalu 4, 8… hingga 30) dan melanjutkan sendiri.
+• Menghapus suka "hantu": tweet lama yang tampil dengan hati kosong tapi masih terhitung sebagai suka. Unlikely menyukainya lagi lalu langsung membatalkannya agar benar-benar hilang.
+• Tiga kecepatan: Hati-hati, Normal, dan Cepat. Kecepatan yang lebih lambat lebih jarang terkena batasan.
+• Berhenti setelah N suka: hanya ingin menghapus 500 suka terbarumu? Atur batasnya.
+• Penghitung langsung untuk proses saat ini, ditambah total sepanjang waktu.
+• Berfungsi di Chrome, Brave, Edge, dan browser berbasis Chromium lainnya.
+
+PRIVAT SEJAK AWAL
+• Tanpa login, tanpa kunci API X, tanpa kata sandi. Bekerja di tab browser kamu sendiri dengan sesi yang sudah kamu punya.
+• Tanpa pengumpulan data, tanpa analitik, tanpa pelacakan, tanpa iklan. Tidak ada yang dikirim ke server mana pun.
+• Hanya berjalan di x.com dan twitter.com.
+• Gratis dan open source. Baca kodenya atau laporkan masalah di GitHub: https://github.com/tberk/unlikely
+
+PERTANYAAN UMUM
+Bagaimana cara menghapus semua suka Twitter / X sekaligus?
+X tidak punya tombol untuk itu. Pasang Unlikely, buka halaman suka kamu, lalu tekan Mulai. Unlikely akan membatalkan suka untukmu sampai tidak ada yang tersisa.
+
+Apakah tweet atau retweet saya ikut terhapus?
+Tidak. Unlikely hanya menghapus suka. Postingan, balasan, repost, dan markah kamu tidak tersentuh.
+
+Profil saya masih menunjukkan jumlah suka. Kenapa?
+Hitungan X sering tidak diperbarui dan ikut menghitung suka hantu. Aktifkan "Hapus juga suka hantu" di Pengaturan dan jalankan lagi.
+
+Apakah akun saya bisa diblokir?
+Unlikely mengeklik tombol batal suka yang sama seperti yang akan kamu klik, dengan kecepatan pilihanmu, dan mundur saat X membatasinya. Meski begitu, mengotomatiskan tindakan mungkin melanggar ketentuan X, jadi gunakan di akun kamu sendiri dengan risiko kamu sendiri.
+
+Bisakah saya tetap memakai browser selama prosesnya berjalan?
+Bisa. Biarkan tab X tetap terbuka; tab itu boleh berada di latar belakang.
+
+Unlikely adalah proyek open source independen dan tidak berafiliasi dengan, didukung oleh, atau disponsori oleh X Corp. "X" dan "Twitter" adalah merek dagang X Corp., yang digunakan di sini hanya untuk menjelaskan dengan apa ekstensi ini bekerja.

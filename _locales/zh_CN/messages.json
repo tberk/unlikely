@@ -1,0 +1,67 @@
+{
+  "extName": { "message": "Unlikely：一键批量取消 X（推特 Twitter）点赞，删除全部喜欢" },
+  "extDescription": { "message": "一键批量取消 X（推特）上的所有喜欢（点赞），清空你的喜欢列表。免费开源，无需登录，不收集任何数据。" },
+
+  "totalTitle": { "message": "累计已取消的喜欢" },
+  "totalAllTime": {
+    "message": "累计 $COUNT$ 条",
+    "placeholders": { "count": { "content": "$1", "example": "3,210" } }
+  },
+  "awayHint": {
+    "message": "在 X 上打开你的喜欢页面，然后点击$START$。",
+    "placeholders": { "start": { "content": "$1", "example": "开始" } }
+  },
+  "openLikes": { "message": "打开我的喜欢" },
+  "goToLikes": { "message": "前往我的喜欢" },
+  "countLabel": { "message": "条已取消（本次）" },
+  "ready": { "message": "准备就绪。" },
+  "start": { "message": "开始" },
+  "startAgain": { "message": "重新开始" },
+  "stop": { "message": "停止" },
+  "settings": { "message": "设置" },
+  "speed": { "message": "速度" },
+  "speedCareful": { "message": "谨慎" },
+  "speedNormal": { "message": "正常" },
+  "speedFast": { "message": "快速" },
+  "limitLabel": { "message": "取消" },
+  "limitPlaceholder": { "message": "全部" },
+  "limitUnit": { "message": "条后停止" },
+  "ghostsLabel": { "message": "同时清除“幽灵喜欢”" },
+  "ghostsHint": { "message": "（在列表中，但爱心未点亮）" },
+  "keepsRunning": { "message": "可以关闭此弹窗，它会在标签页中继续运行。" },
+  "cooldownStatus": {
+    "message": "X 正在限流 — $TIME$ 后继续",
+    "placeholders": { "time": { "content": "$1", "example": "1:35" } }
+  },
+  "errorNotReachable": { "message": "无法连接到页面。请尝试刷新页面。" },
+  "errorNotLikesPage": { "message": "请先打开你的喜欢页面。" },
+
+  "pillCount": {
+    "message": "已取消 $COUNT$ 条",
+    "placeholders": { "count": { "content": "$1", "example": "137" } }
+  },
+  "pillCooldown": {
+    "message": "限流中 · $TIME$ 后继续",
+    "placeholders": { "time": { "content": "$1", "example": "1:35" } }
+  },
+  "stopTitle": { "message": "停止取消喜欢" },
+  "dismiss": { "message": "关闭" },
+
+  "runStarting": { "message": "正在开始…" },
+  "runResuming": { "message": "刷新后继续…" },
+  "runScrolling": { "message": "正在查找更多喜欢…" },
+  "runUnliking": { "message": "正在取消喜欢…" },
+  "runGhost": { "message": "正在清除幽灵喜欢…" },
+  "runRateLimited": { "message": "X 正在限流，暂停中…" },
+  "runLoadFailed": { "message": "X 没有加载出你的喜欢，暂停中…" },
+  "runReloading": { "message": "正在刷新以加载更多喜欢…" },
+  "doneAll": { "message": "全部完成 — 没有更多喜欢了。" },
+  "donePartial": { "message": "已结束，但有些喜欢未能取消。请稍后再试。" },
+  "doneLimit": {
+    "message": "已达到你设置的上限 $LIMIT$ 条。",
+    "placeholders": { "limit": { "content": "$1", "example": "500" } }
+  },
+  "doneLeftPage": { "message": "已停止 — 你离开了喜欢页面。" },
+  "doneLoadFailed": { "message": "已停止 — X 没有显示你的喜欢。请检查页面，稍后再重新开始。" },
+  "doneStopped": { "message": "已停止。" }
+}

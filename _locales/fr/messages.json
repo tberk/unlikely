@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Unlikely : supprimer tous vos J’aime sur X (Twitter) en masse"
+  },
+  "extDescription": {
+    "message": "Retirez tous vos J’aime sur X (Twitter) en un clic. Gratuit, open source, sans connexion, aucune donnée collectée."
+  },
+  "totalTitle": {
+    "message": "J’aime retirés au total"
+  },
+  "totalAllTime": {
+    "message": "$COUNT$ au total",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3,210"
+      }
+    }
+  },
+  "awayHint": {
+    "message": "Ouvrez votre page J’aime sur X, puis appuyez sur $START$.",
+    "placeholders": {
+      "start": {
+        "content": "$1",
+        "example": "Start"
+      }
+    }
+  },
+  "openLikes": {
+    "message": "Ouvrir mes J’aime"
+  },
+  "goToLikes": {
+    "message": "Aller à mes J’aime"
+  },
+  "countLabel": {
+    "message": "retirés pendant cette session"
+  },
+  "ready": {
+    "message": "Prêt."
+  },
+  "start": {
+    "message": "Démarrer"
+  },
+  "startAgain": {
+    "message": "Recommencer"
+  },
+  "stop": {
+    "message": "Arrêter"
+  },
+  "settings": {
+    "message": "Paramètres"
+  },
+  "speed": {
+    "message": "Vitesse"
+  },
+  "speedCareful": {
+    "message": "Prudent"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Rapide"
+  },
+  "limitLabel": {
+    "message": "Arrêter après"
+  },
+  "limitPlaceholder": {
+    "message": "tous"
+  },
+  "limitUnit": {
+    "message": "J’aime"
+  },
+  "ghostsLabel": {
+    "message": "Retirer aussi les J’aime « fantômes »"
+  },
+  "ghostsHint": {
+    "message": "(listés, mais avec un cœur vide)"
+  },
+  "keepsRunning": {
+    "message": "Vous pouvez fermer cette fenêtre : le retrait continue dans l’onglet."
+  },
+  "cooldownStatus": {
+    "message": "Limité par X — reprise dans $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "errorNotReachable": {
+    "message": "Impossible de joindre la page. Essayez de la recharger."
+  },
+  "errorNotLikesPage": {
+    "message": "Ouvrez d’abord votre page J’aime."
+  },
+  "pillCount": {
+    "message": "$COUNT$ retirés",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "137"
+      }
+    }
+  },
+  "pillCooldown": {
+    "message": "Limité · reprise dans $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "stopTitle": {
+    "message": "Arrêter de retirer les J’aime"
+  },
+  "dismiss": {
+    "message": "Fermer"
+  },
+  "runStarting": {
+    "message": "Démarrage…"
+  },
+  "runResuming": {
+    "message": "Reprise après rechargement…"
+  },
+  "runScrolling": {
+    "message": "Recherche d’autres J’aime…"
+  },
+  "runUnliking": {
+    "message": "Retrait du J’aime…"
+  },
+  "runGhost": {
+    "message": "Retrait d’un J’aime fantôme…"
+  },
+  "runRateLimited": {
+    "message": "X limite les actions. Pause…"
+  },
+  "runLoadFailed": {
+    "message": "X n’a pas chargé vos J’aime. Pause…"
+  },
+  "runReloading": {
+    "message": "Rechargement pour trouver d’autres J’aime…"
+  },
+  "doneAll": {
+    "message": "Terminé — il ne reste plus aucun J’aime."
+  },
+  "donePartial": {
+    "message": "Terminé, mais certains J’aime n’ont pas pu être retirés. Réessayez plus tard."
+  },
+  "doneLimit": {
+    "message": "Limite de $LIMIT$ atteinte.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "doneLeftPage": {
+    "message": "Arrêté — vous avez quitté la page J’aime."
+  },
+  "doneLoadFailed": {
+    "message": "Arrêté — X n’affiche pas vos J’aime. Vérifiez la page, puis réessayez plus tard."
+  },
+  "doneStopped": {
+    "message": "Arrêté."
+  }
+}

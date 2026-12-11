@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Unlikely: Descurtir Tudo e Apagar Curtidas do X (Twitter) em Massa"
+  },
+  "extDescription": {
+    "message": "Apague todas as suas curtidas no X (Twitter) em massa, com um clique. Grátis, código aberto, sem login e sem coleta de dados."
+  },
+  "totalTitle": {
+    "message": "Curtidas removidas no total"
+  },
+  "totalAllTime": {
+    "message": "$COUNT$ no total",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3,210"
+      }
+    }
+  },
+  "awayHint": {
+    "message": "Abra sua página de curtidas no X e toque em $START$.",
+    "placeholders": {
+      "start": {
+        "content": "$1",
+        "example": "Start"
+      }
+    }
+  },
+  "openLikes": {
+    "message": "Abrir minhas curtidas"
+  },
+  "goToLikes": {
+    "message": "Ir para minhas curtidas"
+  },
+  "countLabel": {
+    "message": "descurtidos nesta rodada"
+  },
+  "ready": {
+    "message": "Pronto."
+  },
+  "start": {
+    "message": "Iniciar"
+  },
+  "startAgain": {
+    "message": "Iniciar de novo"
+  },
+  "stop": {
+    "message": "Parar"
+  },
+  "settings": {
+    "message": "Configurações"
+  },
+  "speed": {
+    "message": "Velocidade"
+  },
+  "speedCareful": {
+    "message": "Cuidadosa"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Rápida"
+  },
+  "limitLabel": {
+    "message": "Parar após"
+  },
+  "limitPlaceholder": {
+    "message": "todas"
+  },
+  "limitUnit": {
+    "message": "curtidas"
+  },
+  "ghostsLabel": {
+    "message": "Remover também curtidas “fantasma”"
+  },
+  "ghostsHint": {
+    "message": "(na lista, mas com o coração vazio)"
+  },
+  "keepsRunning": {
+    "message": "Você pode fechar esta janela: ele continua rodando na aba."
+  },
+  "cooldownStatus": {
+    "message": "Limitado pelo X — retomando em $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "errorNotReachable": {
+    "message": "Não foi possível acessar a página. Tente recarregá-la."
+  },
+  "errorNotLikesPage": {
+    "message": "Abra sua página de curtidas primeiro."
+  },
+  "pillCount": {
+    "message": "$COUNT$ descurtidos",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "137"
+      }
+    }
+  },
+  "pillCooldown": {
+    "message": "Limitado · retomando em $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "stopTitle": {
+    "message": "Parar de descurtir"
+  },
+  "dismiss": {
+    "message": "Fechar"
+  },
+  "runStarting": {
+    "message": "Iniciando…"
+  },
+  "runResuming": {
+    "message": "Retomando após recarregar…"
+  },
+  "runScrolling": {
+    "message": "Procurando mais curtidas…"
+  },
+  "runUnliking": {
+    "message": "Descurtindo…"
+  },
+  "runGhost": {
+    "message": "Removendo uma curtida fantasma…"
+  },
+  "runRateLimited": {
+    "message": "O X está limitando as ações. Pausando…"
+  },
+  "runLoadFailed": {
+    "message": "O X não carregou suas curtidas. Pausando…"
+  },
+  "runReloading": {
+    "message": "Recarregando para buscar mais curtidas…"
+  },
+  "doneAll": {
+    "message": "Tudo pronto — não há mais curtidas."
+  },
+  "donePartial": {
+    "message": "Concluído, mas algumas curtidas não puderam ser removidas. Tente de novo mais tarde."
+  },
+  "doneLimit": {
+    "message": "Seu limite de $LIMIT$ foi atingido.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "doneLeftPage": {
+    "message": "Parado — você saiu da página de curtidas."
+  },
+  "doneLoadFailed": {
+    "message": "Parado — o X não está mostrando suas curtidas. Confira a página e tente de novo mais tarde."
+  },
+  "doneStopped": {
+    "message": "Parado."
+  }
+}

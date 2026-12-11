@@ -1,0 +1,41 @@
+Unlikely quita automáticamente todos tus me gusta de X (Twitter). Abre tu página de me gusta, pulsa Iniciar y olvídate. Quita el me gusta de cada tweet que hayas marcado, uno por uno, hasta dejar vacía tu pestaña de me gusta.
+
+Ya sea que quieras empezar de cero, ordenar una cuenta antigua o simplemente no quieras años de me gusta a la vista de todos, Unlikely es la forma más rápida de eliminar me gusta de forma masiva sin tener que tocar miles de corazones a mano.
+
+CÓMO FUNCIONA
+1. Ve a tu página de me gusta en x.com (la ventana de la extensión tiene un botón "Abrir mis me gusta").
+2. Haz clic en el icono de Unlikely y pulsa Iniciar.
+3. Si quieres, cierra la ventana. Un pequeño indicador en una esquina de la página muestra cuántos me gusta se han quitado y tiene un botón Detener.
+
+FUNCIONES
+• Quita todos tus me gusta de golpe: elimina todos tus me gusta de X / Twitter, no solo los que ves en pantalla. Se desplaza y recarga la página por su cuenta para seguir avanzando entre miles de me gusta.
+• Gestiona los límites de X por ti: si X empieza a rechazar las acciones, Unlikely hace una pausa (2 minutos, luego 4, 8… hasta 30) y continúa solo.
+• Elimina los me gusta "fantasma": tweets antiguos que aparecen con el corazón vacío pero siguen contando como me gusta. Unlikely les vuelve a dar me gusta y lo quita al instante para que desaparezcan de verdad.
+• Tres velocidades: Prudente, Normal y Rápida. Las más lentas provocan menos límites.
+• Detener tras N me gusta: ¿solo quieres quitar tus 500 me gusta más recientes? Pon un límite.
+• Contador en vivo de la ronda actual y un total acumulado.
+• Funciona en Chrome, Brave, Edge y otros navegadores basados en Chromium.
+
+PRIVADO POR DISEÑO
+• Sin iniciar sesión, sin clave de la API de X y sin contraseña. Funciona en tu propia pestaña del navegador con la sesión que ya tienes abierta.
+• Sin recopilación de datos, sin analíticas, sin rastreo y sin anuncios. No se envía nada a ningún servidor.
+• Solo funciona en x.com y twitter.com.
+• Gratis y de código abierto. Lee el código o informa de un problema en GitHub: https://github.com/tberk/unlikely
+
+PREGUNTAS FRECUENTES
+¿Cómo elimino todos mis me gusta de Twitter / X de una vez?
+X no tiene un botón para eso. Instala Unlikely, abre tu página de me gusta y pulsa Iniciar. Quitará los me gusta por ti hasta que no quede ninguno.
+
+¿Borra mis tweets o retweets?
+No. Unlikely solo quita me gusta. Tus publicaciones, respuestas, reposts y elementos guardados no se tocan.
+
+Mi perfil todavía muestra un número de me gusta. ¿Por qué?
+El contador de X suele estar desactualizado e incluye los me gusta fantasma. Activa "Quitar también los me gusta fantasma" en Ajustes y vuelve a ejecutarlo.
+
+¿Me pueden suspender la cuenta?
+Unlikely pulsa los mismos botones de "Ya no me gusta" que pulsarías tú, al ritmo que elijas, y se detiene cuando X lo limita. Aun así, automatizar acciones puede ir en contra de los términos de X, así que úsalo en tu propia cuenta y bajo tu responsabilidad.
+
+¿Puedo seguir usando el navegador mientras funciona?
+Sí. Deja abierta la pestaña de X; puede estar en segundo plano.
+
+Unlikely es un proyecto independiente de código abierto y no está afiliado, respaldado ni patrocinado por X Corp. "X" y "Twitter" son marcas comerciales de X Corp. y se usan aquí solo para describir con qué funciona la extensión.

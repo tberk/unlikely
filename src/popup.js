@@ -2,7 +2,24 @@ const LIKES_URL = 'https://x.com/i/history/likes';
 const DEFAULTS = { speed: 'fast', limit: 0, ghosts: false };
 
 const $ = (id) => document.getElementById(id);
+const t = (key, subs) => chrome.i18n.getMessage(key, subs) || key;
 let tab = null;
+
+// Fill the page's text from _locales: data-i18n sets the text,
+// data-i18n-title and data-i18n-placeholder set those attributes.
+function localize() {
+  const root = document.documentElement;
+  root.lang = chrome.i18n.getUILanguage();
+  root.dir = t('@@bidi_dir');
+  for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
+  for (const el of document.querySelectorAll('[data-i18n-title]')) el.title = t(el.dataset.i18nTitle);
+  for (const el of document.querySelectorAll('[data-i18n-placeholder]')) el.placeholder = t(el.dataset.i18nPlaceholder);
+  // The Start button's name goes in bold wherever the language puts it.
+  const start = document.createElement('b');
+  start.textContent = t('start');
+  const [before, after] = t('awayHint', ['\u0001']).split('\u0001');
+  $('away-hint').replaceChildren(before, start, after ?? '');
+}
 
 function isX(url) {
   return /^https:\/\/(x|twitter)\.com\//.test(url || '');
@@ -35,26 +52,26 @@ function show(view) {
 function render({ run, likesPage }) {
   if (!likesPage && !run.running) {
     show('away');
-    $('open-likes').textContent = 'Go to my likes';
+    $('open-likes').textContent = t('goToLikes');
     return;
   }
   show('ready');
-  $('count').textContent = run.count;
+  $('count').textContent = run.count.toLocaleString();
 
   const status = $('status');
   status.className = 'status muted';
-  let text = run.message || 'Ready.';
+  let text = t(run.message || 'ready', run.subs);
   if (run.phase === 'cooldown' && run.cooldownUntil) {
     const s = Math.max(0, Math.ceil((run.cooldownUntil - Date.now()) / 1000));
-    text = `Rate-limited by X — resuming in ${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+    text = t('cooldownStatus', [`${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`]);
     status.className = 'status warn';
-  } else if (run.phase === 'done') {
-    status.className = run.message.startsWith('All done') ? 'status ok' : 'status muted';
+  } else if (run.phase === 'done' && run.message === 'doneAll') {
+    status.className = 'status ok';
   }
   status.textContent = text;
 
   const btn = $('toggle');
-  btn.textContent = run.running ? 'Stop' : run.phase === 'done' ? 'Start again' : 'Start';
+  btn.textContent = t(run.running ? 'stop' : run.phase === 'done' ? 'startAgain' : 'start');
   btn.classList.toggle('stop', run.running);
   $('settings').setAttribute('aria-disabled', run.running);
   document.querySelector('footer').hidden = !run.running;
@@ -82,7 +99,7 @@ function readSettings() {
 
 async function renderTotal() {
   const { total } = await chrome.storage.local.get({ total: 0 });
-  $('total').textContent = total ? `${total.toLocaleString()} all time` : '';
+  $('total').textContent = total ? t('totalAllTime', [total.toLocaleString()]) : '';
 }
 
 $('open-likes').addEventListener('click', async () => {
@@ -100,7 +117,7 @@ $('toggle').addEventListener('click', async () => {
     await chrome.storage.sync.set(settings);
     const res = await send({ type: 'start', settings });
     if (!res?.ok) {
-      $('status').textContent = res?.error || 'Could not reach the page. Try reloading it.';
+      $('status').textContent = t(res?.error || 'errorNotReachable');
       $('status').className = 'status err';
       return;
     }
@@ -115,6 +132,8 @@ for (const el of document.querySelectorAll('#settings input')) {
 chrome.storage.onChanged.addListener((changes, area) => {
   if (area === 'local' && changes.total) renderTotal();
 });
+
+localize();
 
 (async () => {
   [tab] = await chrome.tabs.query({ active: true, currentWindow: true });

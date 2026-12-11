@@ -1,0 +1,67 @@
+{
+  "extName": { "message": "Unlikely: X(트위터) 마음에 들어요 일괄 취소 · 좋아요 전체 삭제" },
+  "extDescription": { "message": "X(트위터)에서 누른 마음에 들어요(좋아요)를 클릭 한 번으로 모두 취소합니다. 무료, 오픈 소스, 로그인 불필요, 데이터 수집 없음." },
+
+  "totalTitle": { "message": "지금까지 취소한 마음에 들어요" },
+  "totalAllTime": {
+    "message": "누적 $COUNT$개",
+    "placeholders": { "count": { "content": "$1", "example": "3,210" } }
+  },
+  "awayHint": {
+    "message": "X에서 마음에 들어요 페이지를 연 다음 $START$을 누르세요.",
+    "placeholders": { "start": { "content": "$1", "example": "시작" } }
+  },
+  "openLikes": { "message": "내 마음에 들어요 열기" },
+  "goToLikes": { "message": "내 마음에 들어요로 이동" },
+  "countLabel": { "message": "개 취소됨(이번 실행)" },
+  "ready": { "message": "준비됨." },
+  "start": { "message": "시작" },
+  "startAgain": { "message": "다시 시작" },
+  "stop": { "message": "중지" },
+  "settings": { "message": "설정" },
+  "speed": { "message": "속도" },
+  "speedCareful": { "message": "신중" },
+  "speedNormal": { "message": "보통" },
+  "speedFast": { "message": "빠름" },
+  "limitLabel": { "message": "최대" },
+  "limitPlaceholder": { "message": "전체" },
+  "limitUnit": { "message": "개 후 중지" },
+  "ghostsLabel": { "message": "‘유령 마음에 들어요’도 정리" },
+  "ghostsHint": { "message": "(목록에는 있지만 하트가 비어 있음)" },
+  "keepsRunning": { "message": "이 팝업은 닫아도 됩니다. 탭에서 계속 실행됩니다." },
+  "cooldownStatus": {
+    "message": "X 속도 제한 — $TIME$ 후 재개",
+    "placeholders": { "time": { "content": "$1", "example": "1:35" } }
+  },
+  "errorNotReachable": { "message": "페이지에 연결할 수 없습니다. 페이지를 새로고침해 보세요." },
+  "errorNotLikesPage": { "message": "먼저 마음에 들어요 페이지를 여세요." },
+
+  "pillCount": {
+    "message": "$COUNT$개 취소됨",
+    "placeholders": { "count": { "content": "$1", "example": "137" } }
+  },
+  "pillCooldown": {
+    "message": "속도 제한 · $TIME$ 후 재개",
+    "placeholders": { "time": { "content": "$1", "example": "1:35" } }
+  },
+  "stopTitle": { "message": "취소 작업 중지" },
+  "dismiss": { "message": "닫기" },
+
+  "runStarting": { "message": "시작하는 중…" },
+  "runResuming": { "message": "새로고침 후 다시 시작하는 중…" },
+  "runScrolling": { "message": "마음에 들어요를 더 찾는 중…" },
+  "runUnliking": { "message": "마음에 들어요 취소 중…" },
+  "runGhost": { "message": "유령 마음에 들어요 정리 중…" },
+  "runRateLimited": { "message": "X가 속도를 제한하고 있습니다. 일시 중지 중…" },
+  "runLoadFailed": { "message": "X가 마음에 들어요를 불러오지 못했습니다. 일시 중지 중…" },
+  "runReloading": { "message": "마음에 들어요를 더 불러오려고 새로고침하는 중…" },
+  "doneAll": { "message": "모두 완료 — 더 이상 마음에 들어요가 없습니다." },
+  "donePartial": { "message": "끝났지만 일부 마음에 들어요는 취소하지 못했습니다. 나중에 다시 시도하세요." },
+  "doneLimit": {
+    "message": "설정한 최대치 $LIMIT$개에 도달했습니다.",
+    "placeholders": { "limit": { "content": "$1", "example": "500" } }
+  },
+  "doneLeftPage": { "message": "중지됨 — 마음에 들어요 페이지를 벗어났습니다." },
+  "doneLoadFailed": { "message": "중지됨 — X에 마음에 들어요가 표시되지 않습니다. 페이지를 확인한 뒤 나중에 다시 시작하세요." },
+  "doneStopped": { "message": "중지됨." }
+}

@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Unlikely: удалить все лайки в X (Twitter) — массовое снятие лайков"
+  },
+  "extDescription": {
+    "message": "Массово снимите все лайки в X (Twitter) одним нажатием. Бесплатно, открытый код, без входа в аккаунт, без сбора данных."
+  },
+  "totalTitle": {
+    "message": "Удалено лайков за всё время"
+  },
+  "totalAllTime": {
+    "message": "Всего: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3,210"
+      }
+    }
+  },
+  "awayHint": {
+    "message": "Откройте страницу своих лайков в X и нажмите «$START$».",
+    "placeholders": {
+      "start": {
+        "content": "$1",
+        "example": "Start"
+      }
+    }
+  },
+  "openLikes": {
+    "message": "Открыть мои лайки"
+  },
+  "goToLikes": {
+    "message": "Перейти к моим лайкам"
+  },
+  "countLabel": {
+    "message": "удалено за этот запуск"
+  },
+  "ready": {
+    "message": "Готово к запуску."
+  },
+  "start": {
+    "message": "Начать"
+  },
+  "startAgain": {
+    "message": "Начать заново"
+  },
+  "stop": {
+    "message": "Стоп"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "speed": {
+    "message": "Скорость"
+  },
+  "speedCareful": {
+    "message": "Осторожно"
+  },
+  "speedNormal": {
+    "message": "Обычно"
+  },
+  "speedFast": {
+    "message": "Быстро"
+  },
+  "limitLabel": {
+    "message": "Лимит лайков"
+  },
+  "limitPlaceholder": {
+    "message": "все"
+  },
+  "limitUnit": {
+    "message": "за запуск"
+  },
+  "ghostsLabel": {
+    "message": "Также убрать «лайки-призраки»"
+  },
+  "ghostsHint": {
+    "message": "(в списке, но сердечко не закрашено)"
+  },
+  "keepsRunning": {
+    "message": "Это окно можно закрыть — удаление продолжится во вкладке."
+  },
+  "cooldownStatus": {
+    "message": "X ограничивает запросы — продолжим через $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "errorNotReachable": {
+    "message": "Не удалось связаться со страницей. Попробуйте её перезагрузить."
+  },
+  "errorNotLikesPage": {
+    "message": "Сначала откройте страницу своих лайков."
+  },
+  "pillCount": {
+    "message": "Удалено: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "137"
+      }
+    }
+  },
+  "pillCooldown": {
+    "message": "Лимит запросов · продолжим через $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "stopTitle": {
+    "message": "Остановить удаление лайков"
+  },
+  "dismiss": {
+    "message": "Закрыть"
+  },
+  "runStarting": {
+    "message": "Запуск…"
+  },
+  "runResuming": {
+    "message": "Продолжаем после перезагрузки…"
+  },
+  "runScrolling": {
+    "message": "Ищем ещё лайки…"
+  },
+  "runUnliking": {
+    "message": "Снимаем лайк…"
+  },
+  "runGhost": {
+    "message": "Убираем лайк-призрак…"
+  },
+  "runRateLimited": {
+    "message": "X ограничивает запросы. Пауза…"
+  },
+  "runLoadFailed": {
+    "message": "X не загрузил ваши лайки. Пауза…"
+  },
+  "runReloading": {
+    "message": "Перезагружаем страницу, чтобы найти ещё лайки…"
+  },
+  "doneAll": {
+    "message": "Готово — лайков больше не найдено."
+  },
+  "donePartial": {
+    "message": "Завершено, но некоторые лайки удалить не удалось. Попробуйте позже."
+  },
+  "doneLimit": {
+    "message": "Достигнут ваш лимит: $LIMIT$.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "doneLeftPage": {
+    "message": "Остановлено — вы ушли со страницы лайков."
+  },
+  "doneLoadFailed": {
+    "message": "Остановлено — X не показывает ваши лайки. Проверьте страницу и запустите снова позже."
+  },
+  "doneStopped": {
+    "message": "Остановлено."
+  }
+}

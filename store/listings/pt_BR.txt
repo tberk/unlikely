@@ -1,0 +1,41 @@
+O Unlikely remove automaticamente todas as suas curtidas no X (Twitter). Abra sua página de curtidas, toque em Iniciar e pode deixar com ele. Ele descurte cada tweet que você já curtiu, um por um, até a sua aba de curtidas ficar vazia.
+
+Seja para começar do zero, arrumar uma conta antiga ou simplesmente não deixar anos de curtidas à mostra, o Unlikely é o jeito mais rápido de descurtir tweets em massa sem clicar em milhares de corações na mão.
+
+COMO FUNCIONA
+1. Vá até a sua página de curtidas no x.com (a janela da extensão tem um botão "Abrir minhas curtidas").
+2. Clique no ícone do Unlikely e toque em Iniciar.
+3. Se quiser, feche a janela. Um pequeno indicador no canto da página mostra quantas curtidas já foram removidas e tem um botão Parar.
+
+RECURSOS
+• Descurte tudo de uma vez: apaga todas as suas curtidas no X / Twitter, não só as que aparecem na tela. Ele rola e recarrega a página sozinho para continuar por milhares de curtidas.
+• Lida com os limites do X para você: se o X começar a recusar as descurtidas, o Unlikely faz uma pausa (2 minutos, depois 4, 8… até 30) e continua sozinho.
+• Remove curtidas "fantasma": tweets antigos que aparecem com o coração vazio, mas ainda contam como curtidas. O Unlikely curte e descurte na hora para que sumam de verdade.
+• Três velocidades: Cuidadosa, Normal e Rápida. As mais lentas esbarram em menos limites.
+• Parar após N curtidas: quer apagar só as suas 500 curtidas mais recentes? Defina um limite.
+• Contador ao vivo da rodada atual, além do total geral.
+• Funciona no Chrome, Brave, Edge e outros navegadores baseados no Chromium.
+
+PRIVACIDADE EM PRIMEIRO LUGAR
+• Sem login, sem chave da API do X e sem senha. Funciona na sua própria aba do navegador, com a sessão que você já tem.
+• Sem coleta de dados, sem análises, sem rastreamento e sem anúncios. Nada é enviado para nenhum servidor.
+• Funciona só no x.com e no twitter.com.
+• Grátis e de código aberto. Leia o código ou relate um problema no GitHub: https://github.com/tberk/unlikely
+
+PERGUNTAS FREQUENTES
+Como apago todas as minhas curtidas do Twitter / X de uma vez?
+O X não tem um botão para isso. Instale o Unlikely, abra sua página de curtidas e toque em Iniciar. Ele descurte os tweets para você até não sobrar nenhum.
+
+Ele apaga meus tweets ou retweets?
+Não. O Unlikely só remove curtidas. Seus posts, respostas, reposts e itens salvos continuam intactos.
+
+Meu perfil ainda mostra um número de curtidas. Por quê?
+A contagem do X costuma estar desatualizada e inclui curtidas fantasma. Ative "Remover também curtidas fantasma" em Configurações e rode de novo.
+
+Minha conta pode ser banida?
+O Unlikely clica nos mesmos botões de descurtir que você clicaria, no ritmo que você escolher, e recua quando o X impõe limites. Mesmo assim, automatizar ações pode violar os termos do X, então use na sua própria conta e por sua conta e risco.
+
+Posso continuar usando o navegador enquanto ele roda?
+Sim. Deixe a aba do X aberta; ela pode ficar em segundo plano.
+
+O Unlikely é um projeto independente de código aberto e não é afiliado, endossado nem patrocinado pela X Corp. "X" e "Twitter" são marcas registradas da X Corp., usadas aqui apenas para descrever com o que a extensão funciona.

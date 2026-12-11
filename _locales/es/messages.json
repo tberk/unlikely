@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Unlikely: eliminar todos los me gusta de X (Twitter) de forma masiva"
+  },
+  "extDescription": {
+    "message": "Elimina todos tus me gusta de X (Twitter) con un clic. Gratis, de código abierto, sin iniciar sesión y sin recopilar datos."
+  },
+  "totalTitle": {
+    "message": "Me gusta quitados en total"
+  },
+  "totalAllTime": {
+    "message": "$COUNT$ en total",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3,210"
+      }
+    }
+  },
+  "awayHint": {
+    "message": "Abre tu página de me gusta en X y pulsa $START$.",
+    "placeholders": {
+      "start": {
+        "content": "$1",
+        "example": "Start"
+      }
+    }
+  },
+  "openLikes": {
+    "message": "Abrir mis me gusta"
+  },
+  "goToLikes": {
+    "message": "Ir a mis me gusta"
+  },
+  "countLabel": {
+    "message": "quitados en esta ronda"
+  },
+  "ready": {
+    "message": "Listo."
+  },
+  "start": {
+    "message": "Iniciar"
+  },
+  "startAgain": {
+    "message": "Iniciar de nuevo"
+  },
+  "stop": {
+    "message": "Detener"
+  },
+  "settings": {
+    "message": "Ajustes"
+  },
+  "speed": {
+    "message": "Velocidad"
+  },
+  "speedCareful": {
+    "message": "Prudente"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Rápida"
+  },
+  "limitLabel": {
+    "message": "Detener tras"
+  },
+  "limitPlaceholder": {
+    "message": "todos"
+  },
+  "limitUnit": {
+    "message": "me gusta"
+  },
+  "ghostsLabel": {
+    "message": "Quitar también los me gusta “fantasma”"
+  },
+  "ghostsHint": {
+    "message": "(en la lista, pero con el corazón vacío)"
+  },
+  "keepsRunning": {
+    "message": "Puedes cerrar esta ventana: sigue funcionando en la pestaña."
+  },
+  "cooldownStatus": {
+    "message": "X está limitando la velocidad. Se reanuda en $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "errorNotReachable": {
+    "message": "No se pudo conectar con la página. Prueba a recargarla."
+  },
+  "errorNotLikesPage": {
+    "message": "Primero abre tu página de me gusta."
+  },
+  "pillCount": {
+    "message": "$COUNT$ quitados",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "137"
+      }
+    }
+  },
+  "pillCooldown": {
+    "message": "Límite de X · se reanuda en $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "stopTitle": {
+    "message": "Dejar de quitar me gusta"
+  },
+  "dismiss": {
+    "message": "Cerrar"
+  },
+  "runStarting": {
+    "message": "Iniciando…"
+  },
+  "runResuming": {
+    "message": "Reanudando tras recargar…"
+  },
+  "runScrolling": {
+    "message": "Buscando más me gusta…"
+  },
+  "runUnliking": {
+    "message": "Quitando me gusta…"
+  },
+  "runGhost": {
+    "message": "Quitando un me gusta fantasma…"
+  },
+  "runRateLimited": {
+    "message": "X está limitando la velocidad. Pausando…"
+  },
+  "runLoadFailed": {
+    "message": "X no cargó tus me gusta. Pausando…"
+  },
+  "runReloading": {
+    "message": "Recargando para cargar más me gusta…"
+  },
+  "doneAll": {
+    "message": "Listo: no quedan más me gusta."
+  },
+  "donePartial": {
+    "message": "Terminado, pero no se pudieron quitar algunos me gusta. Inténtalo más tarde."
+  },
+  "doneLimit": {
+    "message": "Se alcanzó tu límite de $LIMIT$.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "doneLeftPage": {
+    "message": "Detenido: saliste de la página de me gusta."
+  },
+  "doneLoadFailed": {
+    "message": "Detenido: X no muestra tus me gusta. Revisa la página y vuelve a intentarlo más tarde."
+  },
+  "doneStopped": {
+    "message": "Detenido."
+  }
+}

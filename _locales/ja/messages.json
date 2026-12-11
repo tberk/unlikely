@@ -1,0 +1,67 @@
+{
+  "extName": { "message": "Unlikely：X（Twitter）のいいねを一括削除・全ツイートのいいねを取り消し" },
+  "extDescription": { "message": "X（Twitter）のいいねをワンクリックで一括削除。これまでのいいねをすべて自動で取り消します。無料・オープンソース・ログイン不要・データ収集なし。" },
+
+  "totalTitle": { "message": "これまでに取り消したいいねの数" },
+  "totalAllTime": {
+    "message": "累計 $COUNT$ 件",
+    "placeholders": { "count": { "content": "$1", "example": "3,210" } }
+  },
+  "awayHint": {
+    "message": "X のいいね一覧ページを開いて、$START$ を押してください。",
+    "placeholders": { "start": { "content": "$1", "example": "開始" } }
+  },
+  "openLikes": { "message": "いいね一覧を開く" },
+  "goToLikes": { "message": "いいね一覧へ移動" },
+  "countLabel": { "message": "件を取り消し（今回）" },
+  "ready": { "message": "準備完了。" },
+  "start": { "message": "開始" },
+  "startAgain": { "message": "もう一度開始" },
+  "stop": { "message": "停止" },
+  "settings": { "message": "設定" },
+  "speed": { "message": "速度" },
+  "speedCareful": { "message": "慎重" },
+  "speedNormal": { "message": "標準" },
+  "speedFast": { "message": "高速" },
+  "limitLabel": { "message": "上限" },
+  "limitPlaceholder": { "message": "全件" },
+  "limitUnit": { "message": "件で停止" },
+  "ghostsLabel": { "message": "「ゴーストいいね」も削除する" },
+  "ghostsHint": { "message": "（一覧にあるのにハートが空のもの）" },
+  "keepsRunning": { "message": "このポップアップは閉じても大丈夫です。タブ内で処理は続きます。" },
+  "cooldownStatus": {
+    "message": "X の制限中 — $TIME$ 後に再開",
+    "placeholders": { "time": { "content": "$1", "example": "1:35" } }
+  },
+  "errorNotReachable": { "message": "ページに接続できませんでした。ページを再読み込みしてください。" },
+  "errorNotLikesPage": { "message": "先にいいね一覧ページを開いてください。" },
+
+  "pillCount": {
+    "message": "$COUNT$ 件を取り消し",
+    "placeholders": { "count": { "content": "$1", "example": "137" } }
+  },
+  "pillCooldown": {
+    "message": "制限中・$TIME$ 後に再開",
+    "placeholders": { "time": { "content": "$1", "example": "1:35" } }
+  },
+  "stopTitle": { "message": "いいねの取り消しを停止" },
+  "dismiss": { "message": "閉じる" },
+
+  "runStarting": { "message": "開始しています…" },
+  "runResuming": { "message": "再読み込み後に再開しています…" },
+  "runScrolling": { "message": "さらにいいねを探しています…" },
+  "runUnliking": { "message": "いいねを取り消しています…" },
+  "runGhost": { "message": "ゴーストいいねを削除しています…" },
+  "runRateLimited": { "message": "X による制限がかかりました。一時停止しています…" },
+  "runLoadFailed": { "message": "X でいいねが読み込まれませんでした。一時停止しています…" },
+  "runReloading": { "message": "さらにいいねを読み込むため再読み込みしています…" },
+  "doneAll": { "message": "完了 — いいねはもう見つかりません。" },
+  "donePartial": { "message": "終了しましたが、取り消せなかったいいねがあります。後でもう一度お試しください。" },
+  "doneLimit": {
+    "message": "設定した上限（$LIMIT$ 件）に達しました。",
+    "placeholders": { "limit": { "content": "$1", "example": "500" } }
+  },
+  "doneLeftPage": { "message": "停止 — いいね一覧ページから移動しました。" },
+  "doneLoadFailed": { "message": "停止 — X にいいねが表示されません。ページを確認して、時間をおいてもう一度開始してください。" },
+  "doneStopped": { "message": "停止しました。" }
+}

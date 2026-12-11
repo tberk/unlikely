@@ -35,6 +35,10 @@ If X rate-limits you, Unlikely pauses (2 minutes at first, up to 30) and resumes
 | Stop after | Stop after N likes. Leave empty to remove all of them. |
 | Ghost likes | Some old likes show up on the likes page with an empty heart, and unliking them does nothing. With this on, Unlikely likes them again and immediately unlikes them, which removes them for real. |
 
+## Languages
+
+Unlikely shows its text in your browser's language: English, Chinese (Simplified), French, German, Hindi, Indonesian, Japanese, Korean, Portuguese (Brazil), Russian, Spanish, Turkish or Ukrainian. Other languages fall back to English. To fix a translation or add a language, see [CONTRIBUTING.md](CONTRIBUTING.md#translations).
+
 ## Caveats
 
 - Unliking can't be undone.

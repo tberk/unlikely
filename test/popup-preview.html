@@ -6,13 +6,13 @@
     <title>Unlikely</title>
     <link rel="stylesheet" href="../src/popup.css" />
     <script>
-      // Preview-only stub of the chrome.* APIs the popup uses. ?state=away|ready|running|cooldown|done
+      // Preview-only stub of the chrome.* APIs the popup uses. ?state=away|ready|running|cooldown|done, ?lang=tr
       const mode = new URLSearchParams(location.search).get('state') || 'running';
       const runs = {
-        ready: { running: false, phase: 'idle', message: '', count: 0 },
-        running: { running: true, phase: 'working', message: 'Unliking…', count: 137 },
-        cooldown: { running: true, phase: 'cooldown', message: '', count: 412, cooldownUntil: Date.now() + 95000 },
-        done: { running: false, phase: 'done', message: 'All done — no more likes found.', count: 1024 },
+        ready: { running: false, phase: 'idle', message: '', subs: [], count: 0 },
+        running: { running: true, phase: 'working', message: 'runUnliking', subs: [], count: 137 },
+        cooldown: { running: true, phase: 'cooldown', message: '', subs: [], count: 412, cooldownUntil: Date.now() + 95000 },
+        done: { running: false, phase: 'done', message: 'doneAll', subs: [], count: 1024 },
       };
       const noop = { addListener() {} };
       window.chrome = {
@@ -25,53 +25,54 @@
         storage: { onChanged: noop, sync: { get: async (d) => d, set: async () => {} }, local: { get: async () => ({ total: 3210 }) } },
       };
     </script>
+    <script src="i18n.js" data-locales="../_locales"></script>
   </head>
   <body style="border:1px solid #2f3336; margin:20px">
     <header>
       <img src="../icons/icon32.png" alt="" width="20" height="20" />
       <h1>Unlikely</h1>
-      <span id="total" class="muted" title="Likes removed all time"></span>
+      <span id="total" class="muted" data-i18n-title="totalTitle"></span>
     </header>
 
     <section id="view-away" hidden>
-      <p>Open your likes page on X, then press <b>Start</b>.</p>
-      <button id="open-likes" class="primary">Open my likes</button>
+      <p id="away-hint"></p>
+      <button id="open-likes" class="primary" data-i18n="openLikes"></button>
     </section>
 
     <section id="view-ready" hidden>
       <div class="stat">
         <span id="count">0</span>
-        <span class="muted">unliked this run</span>
+        <span class="muted" data-i18n="countLabel"></span>
       </div>
-      <p id="status" class="status muted">Ready.</p>
+      <p id="status" class="status muted"></p>
 
-      <button id="toggle" class="primary">Start</button>
+      <button id="toggle" class="primary" data-i18n="start"></button>
 
       <details id="settings">
-        <summary>Settings</summary>
+        <summary data-i18n="settings"></summary>
         <label class="row">
-          <span>Speed</span>
+          <span data-i18n="speed"></span>
           <span class="seg" role="radiogroup">
             <input type="radio" name="speed" id="speed-careful" value="careful" />
-            <label for="speed-careful">Careful</label>
+            <label for="speed-careful" data-i18n="speedCareful"></label>
             <input type="radio" name="speed" id="speed-normal" value="normal" />
-            <label for="speed-normal">Normal</label>
+            <label for="speed-normal" data-i18n="speedNormal"></label>
             <input type="radio" name="speed" id="speed-fast" value="fast" />
-            <label for="speed-fast">Fast</label>
+            <label for="speed-fast" data-i18n="speedFast"></label>
           </span>
         </label>
         <label class="row">
-          <span>Stop after</span>
-          <span><input type="number" id="limit" min="0" step="50" placeholder="all" /> likes</span>
+          <span data-i18n="limitLabel"></span>
+          <span><input type="number" id="limit" min="0" step="50" data-i18n-placeholder="limitPlaceholder" /> <span data-i18n="limitUnit"></span></span>
         </label>
         <label class="row check">
           <input type="checkbox" id="ghosts" />
-          <span>Also clear “ghost” likes <span class="muted">(listed, but heart not filled)</span></span>
+          <span><span data-i18n="ghostsLabel"></span> <span class="muted" data-i18n="ghostsHint"></span></span>
         </label>
       </details>
     </section>
 
-    <footer class="muted">You can close this popup — it keeps running in the tab.</footer>
+    <footer class="muted" data-i18n="keepsRunning"></footer>
 
     <script src="../src/popup.js"></script>
   </body>
