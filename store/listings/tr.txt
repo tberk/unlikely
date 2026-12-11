@@ -1,0 +1,41 @@
+Unlikely, X (Twitter) üzerindeki tüm beğenilerini otomatik olarak kaldırır. Beğeniler sayfanı aç, Başlat’a bas ve gerisini ona bırak. Bugüne kadar beğendiğin her tweetin beğenisini tek tek geri alır; ta ki beğeniler sekmen tamamen boşalana kadar.
+
+İster temiz bir sayfa açmak, ister eski bir hesabı toparlamak, ister yıllardır biriken beğenilerin herkese açık görünmesini istememek olsun: Unlikely, binlerce kalbe tek tek tıklamadan beğenileri toplu olarak kaldırmanın en hızlı yolu.
+
+NASIL ÇALIŞIR
+1. x.com’da beğeniler sayfana git (açılır pencerede “Beğenilerimi aç” düğmesi var).
+2. Unlikely simgesine tıkla ve Başlat’a bas.
+3. İstersen açılır pencereyi kapat. Sayfanın köşesindeki küçük ilerleme kutusu kaç beğeninin kaldırıldığını gösterir ve bir Durdur düğmesi içerir.
+
+ÖZELLİKLER
+• Hepsini toplu kaldır: Yalnızca ekrandakileri değil, X / Twitter’daki tüm beğenilerini siler. Binlerce beğeniyi bitirmek için sayfayı kendisi kaydırır ve gerektiğinde yeniler.
+• Hız sınırlarını senin yerine yönetir: X beğeni kaldırma isteklerini reddetmeye başlarsa Unlikely duraklar (2 dakika, sonra 4, 8… en fazla 30) ve kendiliğinden devam eder.
+• “Hayalet” beğenileri temizler: Kalbi boş görünen ama hâlâ beğenilerinde sayılan eski tweetler. Unlikely bunları önce beğenip hemen ardından beğeniyi geri alır, böylece gerçekten silinirler.
+• Üç hız: Dikkatli, Normal ve Hızlı. Yavaş hızlar daha az hız sınırına takılır.
+• Sınır koy: Yalnızca son 500 beğenini mi temizlemek istiyorsun? Ayarlardan “En fazla … beğeni kaldır” sınırını belirle.
+• O anki tur için canlı sayaç ve bugüne kadarki toplam.
+• Chrome, Brave, Edge ve diğer Chromium tabanlı tarayıcılarda çalışır.
+
+GİZLİLİK ÖNCELİKLİ
+• Giriş yok, X API anahtarı yok, şifre yok. Zaten açık olan oturumunla, kendi tarayıcı sekmende çalışır.
+• Veri toplama, analiz, takip ya da reklam yok. Hiçbir sunucuya hiçbir şey gönderilmez.
+• Yalnızca x.com ve twitter.com’da çalışır.
+• Ücretsiz ve açık kaynak. Kodu oku ya da GitHub’da sorun bildir: https://github.com/tberk/unlikely
+
+SIK SORULAN SORULAR
+Twitter / X’teki tüm beğenilerimi tek seferde nasıl silerim?
+X’te bunun için bir düğme yok. Unlikely’yi yükle, beğeniler sayfanı aç ve Başlat’a bas. Hiç beğeni kalmayana kadar tweetlerin beğenisini senin yerine geri alır.
+
+Tweetlerimi veya retweetlerimi siler mi?
+Hayır. Unlikely yalnızca beğenileri kaldırır. Gönderilerin, yanıtların, yeniden paylaşımların ve yer işaretlerin olduğu gibi kalır.
+
+Profilimdeki beğeni sayısı hâlâ bir rakam gösteriyor. Neden?
+X’in gösterdiği sayı çoğu zaman güncel değildir ve hayalet beğenileri de içerir. Ayarlar’da “Hayalet beğenileri de temizle” seçeneğini aç ve tekrar çalıştır.
+
+Hesabım askıya alınır mı?
+Unlikely, senin de tıklayacağın kalp düğmelerine, senin seçtiğin hızda tıklar ve X hız sınırı uyguladığında geri çekilir. Yine de işlemleri otomatikleştirmek X’in kullanım koşullarına aykırı olabilir; bu yüzden kendi hesabında, sorumluluk sana ait olmak üzere kullan.
+
+Çalışırken tarayıcımı kullanmaya devam edebilir miyim?
+Evet. X sekmesini açık tutman yeterli; arka planda kalabilir.
+
+Unlikely bağımsız, açık kaynaklı bir projedir; X Corp. ile bağlantılı değildir, X Corp. tarafından onaylanmamış veya desteklenmemiştir. “X” ve “Twitter”, X Corp.’un ticari markalarıdır ve burada yalnızca eklentinin hangi hizmetle çalıştığını belirtmek için kullanılmıştır.

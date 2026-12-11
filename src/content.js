@@ -55,6 +55,17 @@
   const isLikesPage = () => /\/likes\/?$/.test(location.pathname);
   const testid = (el) => el.getAttribute('data-testid');
 
+  // Run messages are stored as _locales keys (plus substitutions) and only
+  // turned into text when shown, so the popup and the pill can check them.
+  const say = (message, ...subs) => ({ message, subs: subs.map(String) });
+  function t(key, subs) {
+    try {
+      return chrome.i18n.getMessage(key, subs) || key;
+    } catch {
+      return key; // extension was reloaded under us
+    }
+  }
+
   let run = idleRun();
   let settings = { ...DEFAULTS };
   let token = 0; // bumped on stop so stale loops exit
@@ -67,7 +78,7 @@
   const stuck = (id) => failCount.get(id) >= MAX_TWEET_FAILS;
 
   function idleRun() {
-    return { running: false, phase: 'idle', message: '', count: 0, cooldownUntil: 0, emptyReloads: 0, loadFails: 0 };
+    return { running: false, phase: 'idle', message: '', subs: [], count: 0, cooldownUntil: 0, emptyReloads: 0, loadFails: 0 };
   }
 
   function loadJSON(key, fallback) {
@@ -216,9 +227,9 @@
 
     while (my === token && run.running) {
       // X is a SPA; don't keep clicking hearts if the user navigates elsewhere.
-      if (!isLikesPage()) return finish('Stopped — you left the likes page.');
+      if (!isLikesPage()) return finish('doneLeftPage');
       if (settings.limit && run.count >= settings.limit) {
-        return finish(`Reached your limit of ${settings.limit}.`);
+        return finish('doneLimit', settings.limit);
       }
 
       const target = nextTarget();
@@ -229,7 +240,7 @@
         } else if (++bottomChecks >= BOTTOM_CHECKS) {
           return endOfList(my);
         }
-        update({ phase: 'scrolling', message: 'Looking for more likes…' });
+        update({ phase: 'scrolling', ...say('runScrolling') });
         // Smooth scrolling needs animation frames, which hidden tabs don't get.
         // If the last scroll didn't move the page, jump instead.
         const top = (document.scrollingElement || document.documentElement).scrollTop;
@@ -241,7 +252,7 @@
       }
 
       bottomChecks = 0;
-      update({ phase: 'working', message: target.ghost ? 'Clearing a ghost like…' : 'Unliking…' });
+      update({ phase: 'working', ...say(target.ghost ? 'runGhost' : 'runUnliking') });
       const ok = await removeLike(target, my);
       if (my !== token) return;
 
@@ -264,7 +275,7 @@
         if (fails >= FAILS_BEFORE_COOLDOWN || errorToast()) {
           update({
             phase: 'cooldown',
-            message: 'X is rate-limiting. Pausing…',
+            ...say('runRateLimited'),
             cooldownUntil: Date.now() + cooldown,
           });
           if (!(await wait(cooldown, my))) return;
@@ -284,32 +295,32 @@
   // fetches a fresh list without the ones we already removed.
   async function endOfList(my) {
     const state = timelineState();
-    if (state === 'empty') return finish('All done — no more likes found.');
+    if (state === 'empty') return finish('doneAll');
 
     if (state === 'missing') {
       // Nothing rendered, so this says nothing about how many likes are left.
       // Usually X is rate-limiting the timeline itself: back off, then retry.
       if (run.loadFails >= MAX_LOAD_FAILS) {
-        return finish('Stopped — X isn’t showing your likes. Check the page, then start again later.');
+        return finish('doneLoadFailed');
       }
       const pause = Math.min(COOLDOWN_MIN * 2 ** run.loadFails, COOLDOWN_MAX);
       update({
         phase: 'cooldown',
-        message: 'X didn’t load your likes. Pausing…',
+        ...say('runLoadFailed'),
         cooldownUntil: Date.now() + pause,
         loadFails: run.loadFails + 1,
       });
       if (!(await wait(pause, my))) return;
-      update({ phase: 'reloading', message: 'Reloading to fetch more likes…', cooldownUntil: 0 });
+      update({ phase: 'reloading', ...say('runReloading'), cooldownUntil: 0 });
       return location.reload();
     }
 
     const emptyReloads = removedSinceLoad === 0 ? run.emptyReloads + 1 : 0;
     if (emptyReloads >= MAX_EMPTY_RELOADS) {
-      if (leftovers()) return finish('Finished, but some likes couldn’t be removed. Try again later.');
-      return finish('All done — no more likes found.');
+      if (leftovers()) return finish('donePartial');
+      return finish('doneAll');
     }
-    update({ phase: 'reloading', message: 'Reloading to fetch more likes…', emptyReloads, loadFails: 0 });
+    update({ phase: 'reloading', ...say('runReloading'), emptyReloads, loadFails: 0 });
     location.reload();
   }
 
@@ -319,9 +330,9 @@
 
   function start(opts) {
     if (run.running) return { ok: true };
-    if (!isLikesPage()) return { ok: false, error: 'Open your likes page first.' };
+    if (!isLikesPage()) return { ok: false, error: 'errorNotLikesPage' };
     settings = { ...DEFAULTS, ...opts };
-    run = { ...idleRun(), running: true, phase: 'working', message: 'Starting…' };
+    run = { ...idleRun(), running: true, phase: 'working', ...say('runStarting') };
     removedSinceLoad = 0;
     failed = new WeakSet();
     failCount.clear();
@@ -331,14 +342,14 @@
     return { ok: true };
   }
 
-  function finish(message) {
+  function finish(message, ...subs) {
     token++;
-    update({ running: false, phase: 'done', message, cooldownUntil: 0 });
+    update({ running: false, phase: 'done', ...say(message, ...subs), cooldownUntil: 0 });
   }
 
   function stop() {
     if (!run.running) return;
-    finish('Stopped.');
+    finish('doneStopped');
   }
 
   // Resume a run that survived a reload in this tab.
@@ -346,7 +357,7 @@
     const saved = loadJSON(RUN_KEY, null);
     if (!saved?.run?.running || !isLikesPage()) return;
     settings = { ...DEFAULTS, ...saved.settings };
-    run = { ...idleRun(), ...saved.run, phase: 'working', message: 'Resuming after reload…' };
+    run = { ...idleRun(), ...saved.run, phase: 'working', ...say('runResuming') };
     overlay.render();
     const my = ++token;
     // Give X a moment to render the timeline.
@@ -408,16 +419,22 @@
       if (!host || !host.isConnected) mount();
       const pill = root.querySelector('.pill');
       pill.className = `pill ${run.running ? 'running' : ''} ${run.phase}`;
-      let msg = run.message;
+      pill.dir = t('@@bidi_dir');
+      let msg = t(run.message, run.subs);
       if (run.phase === 'cooldown' && run.cooldownUntil) {
         const s = Math.max(0, Math.ceil((run.cooldownUntil - Date.now()) / 1000));
-        msg = `Rate-limited · resuming in ${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+        msg = t('pillCooldown', [`${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`]);
       }
-      root.querySelector('.text').innerHTML = `<b>${run.count}</b> unliked <span class="msg">· ${escape(msg)}</span>`;
+      // The count goes in bold wherever the language puts it.
+      const count = t('pillCount', ['\u0001'])
+        .split('\u0001')
+        .map(escape)
+        .join(`<b>${run.count.toLocaleString()}</b>`);
+      root.querySelector('.text').innerHTML = `${count} <span class="msg">· ${escape(msg)}</span>`;
       const btn = root.querySelector('button');
-      btn.textContent = run.running ? 'Stop' : '✕';
+      btn.textContent = run.running ? t('stop') : '✕';
       btn.className = run.running ? '' : 'ghost';
-      btn.title = run.running ? 'Stop unliking' : 'Dismiss';
+      btn.title = t(run.running ? 'stopTitle' : 'dismiss');
       clearInterval(ticker);
       if (run.phase === 'cooldown') ticker = setInterval(render, 1000);
     }

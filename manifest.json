@@ -1,9 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "Unlikely: Unlike All Tweets & Delete X (Twitter) Likes in Bulk",
+  "name": "__MSG_extName__",
   "short_name": "Unlikely",
   "version": "1.1.0",
-  "description": "Mass unlike tweets and remove all your likes on X (Twitter) in one click. Free, open source, no login, no data collected.",
+  "description": "__MSG_extDescription__",
+  "default_locale": "en",
   "homepage_url": "https://github.com/tberk/unlikely",
   "permissions": [
     "storage",

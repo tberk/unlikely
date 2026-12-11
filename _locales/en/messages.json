@@ -1,0 +1,187 @@
+{
+  "extName": {
+    "message": "Unlikely: Unlike All Tweets & Delete X (Twitter) Likes in Bulk",
+    "description": "Store title, max 75 characters. Keep 'Unlikely' as is. Phrase the rest the way people in this language search for removing their X / Twitter likes."
+  },
+  "extDescription": {
+    "message": "Mass unlike tweets and remove all your likes on X (Twitter) in one click. Free, open source, no login, no data collected.",
+    "description": "Store summary, max 132 characters."
+  },
+
+  "totalTitle": {
+    "message": "Likes removed all time",
+    "description": "Popup header: tooltip on the all-time total."
+  },
+  "totalAllTime": {
+    "message": "$COUNT$ all time",
+    "description": "Popup header: number of likes removed since install.",
+    "placeholders": { "count": { "content": "$1", "example": "3,210" } }
+  },
+  "awayHint": {
+    "message": "Open your likes page on X, then press $START$.",
+    "description": "Popup, shown when the current tab isn't the likes page. START is the Start button's label, shown in bold.",
+    "placeholders": { "start": { "content": "$1", "example": "Start" } }
+  },
+  "openLikes": {
+    "message": "Open my likes",
+    "description": "Popup button: opens the likes page in a new tab."
+  },
+  "goToLikes": {
+    "message": "Go to my likes",
+    "description": "Popup button: navigates the current X tab to the likes page."
+  },
+  "countLabel": {
+    "message": "unliked this run",
+    "description": "Popup: shown under the big number of likes removed in the current run."
+  },
+  "ready": {
+    "message": "Ready.",
+    "description": "Popup status before a run."
+  },
+  "start": {
+    "message": "Start",
+    "description": "Popup button that starts unliking."
+  },
+  "startAgain": {
+    "message": "Start again",
+    "description": "Popup button after a run has ended."
+  },
+  "stop": {
+    "message": "Stop",
+    "description": "Button that stops a run, in the popup and on the page."
+  },
+  "settings": {
+    "message": "Settings",
+    "description": "Popup: heading of the collapsible settings section."
+  },
+  "speed": {
+    "message": "Speed",
+    "description": "Popup setting label."
+  },
+  "speedCareful": {
+    "message": "Careful",
+    "description": "Speed option: slowest, least likely to be rate-limited."
+  },
+  "speedNormal": {
+    "message": "Normal",
+    "description": "Speed option."
+  },
+  "speedFast": {
+    "message": "Fast",
+    "description": "Speed option."
+  },
+  "limitLabel": {
+    "message": "Stop after",
+    "description": "Popup setting label, followed by a number field and the limitUnit text: 'Stop after [500] likes'."
+  },
+  "limitPlaceholder": {
+    "message": "all",
+    "description": "Placeholder in the empty 'stop after' number field: no limit."
+  },
+  "limitUnit": {
+    "message": "likes",
+    "description": "Shown after the 'stop after' number field."
+  },
+  "ghostsLabel": {
+    "message": "Also clear “ghost” likes",
+    "description": "Popup checkbox. A ghost like is a tweet listed on the likes page whose heart isn't filled in."
+  },
+  "ghostsHint": {
+    "message": "(listed, but heart not filled)",
+    "description": "Popup: short explanation shown after ghostsLabel."
+  },
+  "keepsRunning": {
+    "message": "You can close this popup — it keeps running in the tab.",
+    "description": "Popup footer during a run."
+  },
+  "cooldownStatus": {
+    "message": "Rate-limited by X — resuming in $TIME$",
+    "description": "Popup status while paused. TIME is a countdown in minutes:seconds.",
+    "placeholders": { "time": { "content": "$1", "example": "1:35" } }
+  },
+  "errorNotReachable": {
+    "message": "Could not reach the page. Try reloading it.",
+    "description": "Popup error when the page doesn't respond."
+  },
+  "errorNotLikesPage": {
+    "message": "Open your likes page first.",
+    "description": "Popup error when Start is pressed on another page."
+  },
+
+  "pillCount": {
+    "message": "$COUNT$ unliked",
+    "description": "On-page progress pill. COUNT is shown in bold.",
+    "placeholders": { "count": { "content": "$1", "example": "137" } }
+  },
+  "pillCooldown": {
+    "message": "Rate-limited · resuming in $TIME$",
+    "description": "On-page progress pill while paused. TIME is a countdown in minutes:seconds.",
+    "placeholders": { "time": { "content": "$1", "example": "1:35" } }
+  },
+  "stopTitle": {
+    "message": "Stop unliking",
+    "description": "Tooltip on the pill's Stop button."
+  },
+  "dismiss": {
+    "message": "Dismiss",
+    "description": "Tooltip on the pill's close (✕) button after a run."
+  },
+
+  "runStarting": {
+    "message": "Starting…",
+    "description": "Run status."
+  },
+  "runResuming": {
+    "message": "Resuming after reload…",
+    "description": "Run status after the extension reloaded the page."
+  },
+  "runScrolling": {
+    "message": "Looking for more likes…",
+    "description": "Run status while scrolling the timeline."
+  },
+  "runUnliking": {
+    "message": "Unliking…",
+    "description": "Run status."
+  },
+  "runGhost": {
+    "message": "Clearing a ghost like…",
+    "description": "Run status. See ghostsLabel for what a ghost like is."
+  },
+  "runRateLimited": {
+    "message": "X is rate-limiting. Pausing…",
+    "description": "Run status when X rejects unlikes."
+  },
+  "runLoadFailed": {
+    "message": "X didn’t load your likes. Pausing…",
+    "description": "Run status when X's timeline shows nothing after a reload."
+  },
+  "runReloading": {
+    "message": "Reloading to fetch more likes…",
+    "description": "Run status."
+  },
+  "doneAll": {
+    "message": "All done — no more likes found.",
+    "description": "Final status: every like was removed. Only shown when verified."
+  },
+  "donePartial": {
+    "message": "Finished, but some likes couldn’t be removed. Try again later.",
+    "description": "Final status."
+  },
+  "doneLimit": {
+    "message": "Reached your limit of $LIMIT$.",
+    "description": "Final status when the 'stop after' limit is reached.",
+    "placeholders": { "limit": { "content": "$1", "example": "500" } }
+  },
+  "doneLeftPage": {
+    "message": "Stopped — you left the likes page.",
+    "description": "Final status."
+  },
+  "doneLoadFailed": {
+    "message": "Stopped — X isn’t showing your likes. Check the page, then start again later.",
+    "description": "Final status after X repeatedly failed to load the timeline."
+  },
+  "doneStopped": {
+    "message": "Stopped.",
+    "description": "Final status when the user pressed Stop."
+  }
+}

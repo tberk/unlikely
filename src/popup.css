@@ -70,13 +70,14 @@ button.primary:disabled { opacity: .5; cursor: default; }
 details { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 8px; }
 details[aria-disabled="true"] { opacity: .5; pointer-events: none; }
 summary { cursor: pointer; color: var(--muted); font-size: 13px; user-select: none; }
-.row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; font-size: 13px; }
-.row.check { justify-content: flex-start; align-items: flex-start; }
+.row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 8px; margin-top: 10px; font-size: 13px; }
+.row.check { flex-wrap: nowrap; justify-content: flex-start; align-items: flex-start; }
 .row.check input { margin: 2px 0 0; accent-color: var(--accent); }
 
-.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+/* Never squeezed: in languages with long speed names it moves below its label instead. */
+.seg { display: inline-flex; flex: none; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
 .seg input { position: absolute; opacity: 0; pointer-events: none; }
-.seg label { padding: 4px 9px; cursor: pointer; font-size: 12px; }
+.seg label { padding: 4px 9px; cursor: pointer; font-size: 12px; white-space: nowrap; }
 .seg input:checked + label { background: var(--btn-bg); color: var(--btn-fg); }
 .seg input:focus-visible + label { outline: 2px solid var(--accent); }
 

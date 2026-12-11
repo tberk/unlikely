@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Unlikely: Batal Suka Semua Tweet & Hapus Suka X (Twitter) Sekaligus"
+  },
+  "extDescription": {
+    "message": "Hapus semua suka kamu di X (Twitter) sekaligus dengan sekali klik. Gratis, open source, tanpa login, tanpa pengumpulan data."
+  },
+  "totalTitle": {
+    "message": "Total suka yang dihapus"
+  },
+  "totalAllTime": {
+    "message": "$COUNT$ total",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3,210"
+      }
+    }
+  },
+  "awayHint": {
+    "message": "Buka halaman suka kamu di X, lalu tekan $START$.",
+    "placeholders": {
+      "start": {
+        "content": "$1",
+        "example": "Start"
+      }
+    }
+  },
+  "openLikes": {
+    "message": "Buka suka saya"
+  },
+  "goToLikes": {
+    "message": "Ke suka saya"
+  },
+  "countLabel": {
+    "message": "dibatalkan kali ini"
+  },
+  "ready": {
+    "message": "Siap."
+  },
+  "start": {
+    "message": "Mulai"
+  },
+  "startAgain": {
+    "message": "Mulai lagi"
+  },
+  "stop": {
+    "message": "Berhenti"
+  },
+  "settings": {
+    "message": "Pengaturan"
+  },
+  "speed": {
+    "message": "Kecepatan"
+  },
+  "speedCareful": {
+    "message": "Hati-hati"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Cepat"
+  },
+  "limitLabel": {
+    "message": "Berhenti setelah"
+  },
+  "limitPlaceholder": {
+    "message": "semua"
+  },
+  "limitUnit": {
+    "message": "suka"
+  },
+  "ghostsLabel": {
+    "message": "Hapus juga suka “hantu”"
+  },
+  "ghostsHint": {
+    "message": "(ada di daftar, tapi hati tidak terisi)"
+  },
+  "keepsRunning": {
+    "message": "Kamu boleh menutup popup ini — prosesnya tetap berjalan di tab."
+  },
+  "cooldownStatus": {
+    "message": "Dibatasi oleh X — lanjut dalam $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "errorNotReachable": {
+    "message": "Halaman tidak bisa dihubungi. Coba muat ulang."
+  },
+  "errorNotLikesPage": {
+    "message": "Buka halaman suka kamu dulu."
+  },
+  "pillCount": {
+    "message": "$COUNT$ dibatalkan",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "137"
+      }
+    }
+  },
+  "pillCooldown": {
+    "message": "Dibatasi · lanjut dalam $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "stopTitle": {
+    "message": "Berhenti membatalkan suka"
+  },
+  "dismiss": {
+    "message": "Tutup"
+  },
+  "runStarting": {
+    "message": "Memulai…"
+  },
+  "runResuming": {
+    "message": "Melanjutkan setelah muat ulang…"
+  },
+  "runScrolling": {
+    "message": "Mencari suka lainnya…"
+  },
+  "runUnliking": {
+    "message": "Membatalkan suka…"
+  },
+  "runGhost": {
+    "message": "Menghapus suka hantu…"
+  },
+  "runRateLimited": {
+    "message": "X membatasi aktivitas. Menjeda…"
+  },
+  "runLoadFailed": {
+    "message": "X tidak memuat suka kamu. Menjeda…"
+  },
+  "runReloading": {
+    "message": "Memuat ulang untuk mengambil suka lainnya…"
+  },
+  "doneAll": {
+    "message": "Selesai — tidak ada suka lagi."
+  },
+  "donePartial": {
+    "message": "Selesai, tapi beberapa suka tidak bisa dihapus. Coba lagi nanti."
+  },
+  "doneLimit": {
+    "message": "Batas $LIMIT$ kamu sudah tercapai.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "doneLeftPage": {
+    "message": "Dihentikan — kamu meninggalkan halaman suka."
+  },
+  "doneLoadFailed": {
+    "message": "Dihentikan — X tidak menampilkan suka kamu. Periksa halamannya, lalu mulai lagi nanti."
+  },
+  "doneStopped": {
+    "message": "Dihentikan."
+  }
+}

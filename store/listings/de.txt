@@ -1,0 +1,41 @@
+Unlikely entfernt automatisch alle deine Likes auf X (Twitter). Öffne deine Likes-Seite, klicke auf Start und lehn dich zurück. Unlikely entfernt das Like von jedem Tweet, den du je geliked hast, einen nach dem anderen, bis dein Likes-Tab leer ist.
+
+Ob du einen Neuanfang willst, einen alten Account aufräumst oder einfach nicht möchtest, dass Jahre an Likes öffentlich sichtbar sind: Mit Unlikely entfernst du Likes in Masse am schnellsten, ohne Tausende Herzen von Hand anzuklicken.
+
+SO FUNKTIONIERT’S
+1. Öffne deine Likes-Seite auf x.com (im Pop-up gibt es dafür den Button „Meine Likes öffnen“).
+2. Klicke auf das Unlikely-Symbol und dann auf Start.
+3. Schließ das Pop-up ruhig. Eine kleine Fortschrittsanzeige in der Ecke der Seite zeigt, wie viele Likes schon entfernt wurden, und hat einen Stopp-Button.
+
+FUNKTIONEN
+• Alles auf einmal entfernen: löscht alle deine Likes auf X / Twitter, nicht nur die sichtbaren. Unlikely scrollt und lädt die Seite selbstständig neu, um sich durch Tausende Likes zu arbeiten.
+• Kümmert sich um Rate-Limits: Wenn X das Entfernen von Likes ablehnt, macht Unlikely eine Pause (2 Minuten, dann 4, 8 … bis zu 30) und macht danach von selbst weiter.
+• Entfernt „Geister-Likes“: alte gelikte Tweets, deren Herz leer angezeigt wird, die aber trotzdem zu deinen Likes zählen. Unlikely liked sie kurz erneut und entfernt das Like sofort wieder, damit sie wirklich weg sind.
+• Drei Tempostufen: Vorsichtig, Normal und Schnell. Langsamere Stufen lösen seltener Rate-Limits aus.
+• Stoppen nach N Likes: Du willst nur deine letzten 500 Likes entfernen? Setz ein Limit.
+• Live-Zähler für den aktuellen Durchlauf und eine Gesamtzahl.
+• Funktioniert in Chrome, Brave, Edge und anderen Chromium-Browsern.
+
+DATENSCHUTZ VON ANFANG AN
+• Kein Login, kein X-API-Schlüssel, kein Passwort. Unlikely arbeitet in deinem eigenen Browser-Tab mit der Sitzung, die du ohnehin schon hast.
+• Keine Datenerfassung, keine Analyse, kein Tracking, keine Werbung. Es wird nichts an irgendeinen Server gesendet.
+• Läuft nur auf x.com und twitter.com.
+• Kostenlos und Open Source. Lies den Code oder melde ein Problem auf GitHub: https://github.com/tberk/unlikely
+
+HÄUFIGE FRAGEN
+Wie lösche ich alle meine Likes auf Twitter / X auf einmal?
+X hat dafür keinen Button. Installiere Unlikely, öffne deine Likes-Seite und klicke auf Start. Unlikely entfernt die Likes für dich, bis keine mehr übrig sind.
+
+Löscht es meine Tweets oder Retweets?
+Nein. Unlikely entfernt nur Likes. Deine Posts, Antworten, Reposts und Lesezeichen bleiben unangetastet.
+
+In meinem Profil steht immer noch eine Zahl bei den Likes. Warum?
+Die Zahl von X ist oft veraltet und enthält Geister-Likes. Aktiviere in den Einstellungen „Auch ‚Geister-Likes‘ entfernen“ und starte Unlikely noch einmal.
+
+Wird mein Account gesperrt?
+Unlikely klickt dieselben Buttons, die du auch klicken würdest, in einem Tempo, das du wählst, und pausiert, wenn X ausbremst. Trotzdem kann das Automatisieren von Aktionen gegen die Nutzungsbedingungen von X verstoßen. Verwende es also nur für deinen eigenen Account und auf eigenes Risiko.
+
+Kann ich meinen Browser weiter benutzen, während es läuft?
+Ja. Lass den X-Tab einfach offen; er darf im Hintergrund sein.
+
+Unlikely ist ein unabhängiges Open-Source-Projekt und steht in keiner Verbindung zu X Corp., wird von X Corp. weder unterstützt noch gesponsert. „X“ und „Twitter“ sind Marken der X Corp. und werden hier nur verwendet, um zu beschreiben, womit die Erweiterung funktioniert.

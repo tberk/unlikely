@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Unlikely: Twitter (X) Beğeni Silme – Tüm Beğenileri Tek Tıkla Toplu Kaldır"
+  },
+  "extDescription": {
+    "message": "X (Twitter) beğenilerinin tamamını tek tıkla toplu olarak kaldır. Ücretsiz, açık kaynak, giriş gerekmez, veri toplanmaz."
+  },
+  "totalTitle": {
+    "message": "Bugüne kadar kaldırılan beğeniler"
+  },
+  "totalAllTime": {
+    "message": "toplam $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3,210"
+      }
+    }
+  },
+  "awayHint": {
+    "message": "X’te beğeniler sayfanı aç, sonra $START$ düğmesine bas.",
+    "placeholders": {
+      "start": {
+        "content": "$1",
+        "example": "Start"
+      }
+    }
+  },
+  "openLikes": {
+    "message": "Beğenilerimi aç"
+  },
+  "goToLikes": {
+    "message": "Beğenilerime git"
+  },
+  "countLabel": {
+    "message": "bu turda kaldırıldı"
+  },
+  "ready": {
+    "message": "Hazır."
+  },
+  "start": {
+    "message": "Başlat"
+  },
+  "startAgain": {
+    "message": "Yeniden başlat"
+  },
+  "stop": {
+    "message": "Durdur"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "speed": {
+    "message": "Hız"
+  },
+  "speedCareful": {
+    "message": "Dikkatli"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Hızlı"
+  },
+  "limitLabel": {
+    "message": "En fazla"
+  },
+  "limitPlaceholder": {
+    "message": "tümü"
+  },
+  "limitUnit": {
+    "message": "beğeni kaldır"
+  },
+  "ghostsLabel": {
+    "message": "“Hayalet” beğenileri de temizle"
+  },
+  "ghostsHint": {
+    "message": "(listede görünen ama kalbi boş olanlar)"
+  },
+  "keepsRunning": {
+    "message": "Bu pencereyi kapatabilirsin; işlem sekmede devam eder."
+  },
+  "cooldownStatus": {
+    "message": "X hız sınırı uyguladı — $TIME$ sonra devam edecek",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "errorNotReachable": {
+    "message": "Sayfaya ulaşılamadı. Sayfayı yenilemeyi dene."
+  },
+  "errorNotLikesPage": {
+    "message": "Önce beğeniler sayfanı aç."
+  },
+  "pillCount": {
+    "message": "$COUNT$ beğeni kaldırıldı",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "137"
+      }
+    }
+  },
+  "pillCooldown": {
+    "message": "Hız sınırı · $TIME$ sonra devam",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "stopTitle": {
+    "message": "Beğeni kaldırmayı durdur"
+  },
+  "dismiss": {
+    "message": "Kapat"
+  },
+  "runStarting": {
+    "message": "Başlatılıyor…"
+  },
+  "runResuming": {
+    "message": "Yenilemeden sonra devam ediliyor…"
+  },
+  "runScrolling": {
+    "message": "Başka beğeni aranıyor…"
+  },
+  "runUnliking": {
+    "message": "Beğeni kaldırılıyor…"
+  },
+  "runGhost": {
+    "message": "Hayalet beğeni temizleniyor…"
+  },
+  "runRateLimited": {
+    "message": "X hız sınırı uyguluyor. Duraklatılıyor…"
+  },
+  "runLoadFailed": {
+    "message": "X, beğenilerini yüklemedi. Duraklatılıyor…"
+  },
+  "runReloading": {
+    "message": "Başka beğeniler için sayfa yenileniyor…"
+  },
+  "doneAll": {
+    "message": "Tamamlandı — başka beğeni bulunamadı."
+  },
+  "donePartial": {
+    "message": "Bitti, ancak bazı beğeniler kaldırılamadı. Daha sonra yeniden dene."
+  },
+  "doneLimit": {
+    "message": "Belirlediğin $LIMIT$ beğeni sınırına ulaşıldı.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "doneLeftPage": {
+    "message": "Durduruldu — beğeniler sayfasından ayrıldın."
+  },
+  "doneLoadFailed": {
+    "message": "Durduruldu — X, beğenilerini göstermiyor. Sayfayı kontrol et ve daha sonra yeniden başlat."
+  },
+  "doneStopped": {
+    "message": "Durduruldu."
+  }
+}

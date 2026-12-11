@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Unlikely: Alle Likes auf X (Twitter) löschen & Tweets in Masse entliken"
+  },
+  "extDescription": {
+    "message": "Entferne alle deine Likes auf X (Twitter) mit einem Klick. Kostenlos, Open Source, ohne Login, keine Datenerfassung."
+  },
+  "totalTitle": {
+    "message": "Insgesamt entfernte Likes"
+  },
+  "totalAllTime": {
+    "message": "$COUNT$ insgesamt",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3,210"
+      }
+    }
+  },
+  "awayHint": {
+    "message": "Öffne deine Likes-Seite auf X und klicke dann auf $START$.",
+    "placeholders": {
+      "start": {
+        "content": "$1",
+        "example": "Start"
+      }
+    }
+  },
+  "openLikes": {
+    "message": "Meine Likes öffnen"
+  },
+  "goToLikes": {
+    "message": "Zu meinen Likes"
+  },
+  "countLabel": {
+    "message": "in diesem Durchlauf entfernt"
+  },
+  "ready": {
+    "message": "Bereit."
+  },
+  "start": {
+    "message": "Start"
+  },
+  "startAgain": {
+    "message": "Neu starten"
+  },
+  "stop": {
+    "message": "Stopp"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "speed": {
+    "message": "Tempo"
+  },
+  "speedCareful": {
+    "message": "Vorsichtig"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Schnell"
+  },
+  "limitLabel": {
+    "message": "Stoppen nach"
+  },
+  "limitPlaceholder": {
+    "message": "allen"
+  },
+  "limitUnit": {
+    "message": "Likes"
+  },
+  "ghostsLabel": {
+    "message": "Auch „Geister-Likes“ entfernen"
+  },
+  "ghostsHint": {
+    "message": "(gelistet, aber Herz nicht ausgefüllt)"
+  },
+  "keepsRunning": {
+    "message": "Du kannst dieses Fenster schließen – es läuft im Tab weiter."
+  },
+  "cooldownStatus": {
+    "message": "Von X ausgebremst – weiter in $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "errorNotReachable": {
+    "message": "Seite nicht erreichbar. Lade sie neu und versuch es noch einmal."
+  },
+  "errorNotLikesPage": {
+    "message": "Öffne zuerst deine Likes-Seite."
+  },
+  "pillCount": {
+    "message": "$COUNT$ entfernt",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "137"
+      }
+    }
+  },
+  "pillCooldown": {
+    "message": "Ausgebremst · weiter in $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "stopTitle": {
+    "message": "Entfernen stoppen"
+  },
+  "dismiss": {
+    "message": "Schließen"
+  },
+  "runStarting": {
+    "message": "Wird gestartet …"
+  },
+  "runResuming": {
+    "message": "Geht nach dem Neuladen weiter …"
+  },
+  "runScrolling": {
+    "message": "Suche weitere Likes …"
+  },
+  "runUnliking": {
+    "message": "Like wird entfernt …"
+  },
+  "runGhost": {
+    "message": "Geister-Like wird entfernt …"
+  },
+  "runRateLimited": {
+    "message": "X bremst gerade aus. Pause …"
+  },
+  "runLoadFailed": {
+    "message": "X hat deine Likes nicht geladen. Pause …"
+  },
+  "runReloading": {
+    "message": "Lade neu, um weitere Likes zu holen …"
+  },
+  "doneAll": {
+    "message": "Fertig – keine Likes mehr gefunden."
+  },
+  "donePartial": {
+    "message": "Beendet, aber einige Likes ließen sich nicht entfernen. Versuch es später noch einmal."
+  },
+  "doneLimit": {
+    "message": "Dein Limit von $LIMIT$ ist erreicht.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "doneLeftPage": {
+    "message": "Gestoppt – du hast die Likes-Seite verlassen."
+  },
+  "doneLoadFailed": {
+    "message": "Gestoppt – X zeigt deine Likes nicht an. Prüfe die Seite und starte später neu."
+  },
+  "doneStopped": {
+    "message": "Gestoppt."
+  }
+}

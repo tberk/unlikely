@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Unlikely: X (Twitter) के सारे लाइक एक साथ हटाएँ – Bulk Unlike"
+  },
+  "extDescription": {
+    "message": "एक क्लिक में X (Twitter) के सभी ट्वीट अनलाइक करें और सारे लाइक हटाएँ। मुफ़्त, ओपन सोर्स, कोई लॉगिन नहीं, कोई डेटा संग्रह नहीं।"
+  },
+  "totalTitle": {
+    "message": "अब तक हटाए गए कुल लाइक"
+  },
+  "totalAllTime": {
+    "message": "कुल: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3,210"
+      }
+    }
+  },
+  "awayHint": {
+    "message": "X पर अपने लाइक वाला पेज खोलें, फिर $START$ दबाएँ।",
+    "placeholders": {
+      "start": {
+        "content": "$1",
+        "example": "Start"
+      }
+    }
+  },
+  "openLikes": {
+    "message": "मेरे लाइक खोलें"
+  },
+  "goToLikes": {
+    "message": "मेरे लाइक पर जाएँ"
+  },
+  "countLabel": {
+    "message": "इस बार हटाए गए"
+  },
+  "ready": {
+    "message": "शुरू करने के लिए तैयार।"
+  },
+  "start": {
+    "message": "शुरू करें"
+  },
+  "startAgain": {
+    "message": "फिर से शुरू करें"
+  },
+  "stop": {
+    "message": "रोकें"
+  },
+  "settings": {
+    "message": "सेटिंग्स"
+  },
+  "speed": {
+    "message": "गति"
+  },
+  "speedCareful": {
+    "message": "सावधान"
+  },
+  "speedNormal": {
+    "message": "सामान्य"
+  },
+  "speedFast": {
+    "message": "तेज़"
+  },
+  "limitLabel": {
+    "message": "सीमा"
+  },
+  "limitPlaceholder": {
+    "message": "सभी"
+  },
+  "limitUnit": {
+    "message": "लाइक के बाद रुकें"
+  },
+  "ghostsLabel": {
+    "message": "“घोस्ट लाइक” भी हटाएँ"
+  },
+  "ghostsHint": {
+    "message": "(सूची में हैं, पर दिल भरा हुआ नहीं है)"
+  },
+  "keepsRunning": {
+    "message": "आप यह पॉपअप बंद कर सकते हैं — टैब में काम चलता रहेगा।"
+  },
+  "cooldownStatus": {
+    "message": "X ने रफ़्तार सीमित की है — $TIME$ में फिर शुरू होगा",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "errorNotReachable": {
+    "message": "पेज से संपर्क नहीं हो सका। पेज को रीलोड करके देखें।"
+  },
+  "errorNotLikesPage": {
+    "message": "पहले अपने लाइक वाला पेज खोलें।"
+  },
+  "pillCount": {
+    "message": "हटाए गए: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "137"
+      }
+    }
+  },
+  "pillCooldown": {
+    "message": "रफ़्तार सीमित · $TIME$ में फिर शुरू",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "1:35"
+      }
+    }
+  },
+  "stopTitle": {
+    "message": "अनलाइक करना रोकें"
+  },
+  "dismiss": {
+    "message": "बंद करें"
+  },
+  "runStarting": {
+    "message": "शुरू हो रहा है…"
+  },
+  "runResuming": {
+    "message": "रीलोड के बाद फिर से शुरू हो रहा है…"
+  },
+  "runScrolling": {
+    "message": "और लाइक ढूँढ रहे हैं…"
+  },
+  "runUnliking": {
+    "message": "अनलाइक कर रहे हैं…"
+  },
+  "runGhost": {
+    "message": "घोस्ट लाइक हटा रहे हैं…"
+  },
+  "runRateLimited": {
+    "message": "X रफ़्तार सीमित कर रहा है। रुक रहे हैं…"
+  },
+  "runLoadFailed": {
+    "message": "X ने आपके लाइक लोड नहीं किए। रुक रहे हैं…"
+  },
+  "runReloading": {
+    "message": "और लाइक लाने के लिए पेज रीलोड कर रहे हैं…"
+  },
+  "doneAll": {
+    "message": "सब हो गया — कोई और लाइक नहीं मिला।"
+  },
+  "donePartial": {
+    "message": "पूरा हुआ, पर कुछ लाइक हटाए नहीं जा सके। बाद में फिर कोशिश करें।"
+  },
+  "doneLimit": {
+    "message": "आपकी सीमा पूरी हुई: $LIMIT$।",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "doneLeftPage": {
+    "message": "रुक गया — आपने लाइक वाला पेज छोड़ दिया।"
+  },
+  "doneLoadFailed": {
+    "message": "रुक गया — X आपके लाइक नहीं दिखा रहा। पेज जाँचें, फिर बाद में दोबारा शुरू करें।"
+  },
+  "doneStopped": {
+    "message": "रोक दिया गया।"
+  }
+}
