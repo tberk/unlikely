@@ -14,6 +14,7 @@
   const FAILS_BEFORE_COOLDOWN = 3;
   const BOTTOM_CHECKS = 5; // consecutive "at bottom, nothing to do" checks before reloading
   const MAX_EMPTY_RELOADS = 2; // reloads in a row that removed nothing => finished
+  const MAX_LOAD_FAILS = 3; // reloads in a row where the timeline never rendered => give up
   const RATE_LIMIT_RE = /limit|try again|too many|something went wrong/i;
 
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -29,7 +30,7 @@
   const handled = new Set(loadJSON(DONE_KEY, [])); // tweet ids we unliked (guards ghost mode)
 
   function idleRun() {
-    return { running: false, phase: 'idle', message: '', count: 0, cooldownUntil: 0, emptyReloads: 0 };
+    return { running: false, phase: 'idle', message: '', count: 0, cooldownUntil: 0, emptyReloads: 0, loadFails: 0 };
   }
 
   function loadJSON(key, fallback) {
@@ -105,6 +106,15 @@
     return null;
   }
 
+  // What X actually rendered: 'tweets', its own 'empty' state, or nothing at
+  // all ('missing'), which is what a failed or rate-limited load looks like.
+  function timelineState() {
+    const col = column();
+    if (col.querySelector('article')) return 'tweets';
+    if (col.querySelector('[data-testid="emptyState"]')) return 'empty';
+    return 'missing';
+  }
+
   function atBottom() {
     const el = document.scrollingElement || document.documentElement;
     return el.scrollTop + window.innerHeight >= el.scrollHeight - 200;
@@ -146,6 +156,7 @@
     let fails = 0;
     let cooldown = COOLDOWN_MIN;
     let bottomChecks = 0;
+    let lastTop = -1;
 
     while (my === token && run.running) {
       // X is a SPA; don't keep clicking hearts if the user navigates elsewhere.
@@ -160,10 +171,15 @@
         if (isLoading() || !atBottom()) {
           bottomChecks = 0;
         } else if (++bottomChecks >= BOTTOM_CHECKS) {
-          return endOfList();
+          return endOfList(my);
         }
         update({ phase: 'scrolling', message: 'Looking for more likes…' });
-        window.scrollBy({ top: window.innerHeight * 0.8, behavior: 'smooth' });
+        // Smooth scrolling needs animation frames, which hidden tabs don't get.
+        // If the last scroll didn't move the page, jump instead.
+        const top = (document.scrollingElement || document.documentElement).scrollTop;
+        const jump = document.hidden || top === lastTop;
+        window.scrollBy({ top: window.innerHeight * 0.8, behavior: jump ? 'instant' : 'smooth' });
+        lastTop = top;
         if (!(await wait(1500, my))) return;
         continue;
       }
@@ -204,10 +220,31 @@
 
   // X's likes timeline often stops paginating after a while; a reload
   // fetches a fresh list without the ones we already removed.
-  function endOfList() {
+  async function endOfList(my) {
+    const state = timelineState();
+    if (state === 'empty') return finish('All done — no more likes found.');
+
+    if (state === 'missing') {
+      // Nothing rendered, so this says nothing about how many likes are left.
+      // Usually X is rate-limiting the timeline itself: back off, then retry.
+      if (run.loadFails >= MAX_LOAD_FAILS) {
+        return finish('Stopped — X isn’t showing your likes. Check the page, then start again later.');
+      }
+      const pause = Math.min(COOLDOWN_MIN * 2 ** run.loadFails, COOLDOWN_MAX);
+      update({
+        phase: 'cooldown',
+        message: 'X didn’t load your likes. Pausing…',
+        cooldownUntil: Date.now() + pause,
+        loadFails: run.loadFails + 1,
+      });
+      if (!(await wait(pause, my))) return;
+      update({ phase: 'reloading', message: 'Reloading to fetch more likes…', cooldownUntil: 0 });
+      return location.reload();
+    }
+
     const emptyReloads = removedSinceLoad === 0 ? run.emptyReloads + 1 : 0;
     if (emptyReloads >= MAX_EMPTY_RELOADS) return finish('All done — no more likes found.');
-    update({ phase: 'reloading', message: 'Reloading to fetch more likes…', emptyReloads });
+    update({ phase: 'reloading', message: 'Reloading to fetch more likes…', emptyReloads, loadFails: 0 });
     location.reload();
   }
 
@@ -242,7 +279,7 @@
     const saved = loadJSON(RUN_KEY, null);
     if (!saved?.run?.running || !isLikesPage()) return;
     settings = { ...DEFAULTS, ...saved.settings };
-    run = { ...saved.run, phase: 'working', message: 'Resuming after reload…' };
+    run = { ...idleRun(), ...saved.run, phase: 'working', message: 'Resuming after reload…' };
     overlay.render();
     const my = ++token;
     // Give X a moment to render the timeline.

@@ -25,7 +25,8 @@ store/               Web Store listing copy, screenshots and promo tiles
 ## How it works
 
 - Finds liked hearts (`data-testid="unlike"`) in the timeline, clicks one at a time, and checks the heart actually flipped and didn't snap back.
-- Scrolls to load more. When X's timeline stops loading, it reloads the page to get a fresh list and carries on. Two reloads in a row with nothing left means it's done.
+- Scrolls to load more. When X's timeline stops loading, it reloads the page to get a fresh list and carries on. It's done when X shows its empty state, or after two reloads in a row with tweets on the page but nothing left to unlike.
+- If the timeline renders nothing at all after a reload (X failed to load it, usually rate limiting), that doesn't count as done: it pauses and reloads, and stops with a "not showing your likes" message after 3 such loads in a row.
 - After 3 failed unlikes in a row (or an X error toast), it pauses for 2 minutes, then 4, 8, … up to 30 minutes, and resumes on its own.
 - Stops by itself if you navigate away from the likes page.
 - Run state lives in `sessionStorage`, so a run survives the reloads it triggers.
@@ -53,6 +54,10 @@ Query params:
 | `total` | Number of tweets. |
 | `ghostEvery` | Every Nth tweet is a ghost like. |
 | `failAfter` | The server rejects unlikes after N, to test the rate-limit cooldown. |
+| `loadFail` | The timeline renders nothing on the first N page loads, to test load failures. |
+| `autostart` | Start a run on the first load, without the console. Add `ghosts` to turn ghost mode on. |
+
+The box in the top-right corner shows the mock server's counters and the content script's current state.
 
 To preview the popup in a normal tab, serve the repo root (`python3 -m http.server`) and open `/test/popup-preview.html?state=ready|running|cooldown|done|away`.
 

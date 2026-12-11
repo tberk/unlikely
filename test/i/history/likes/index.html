@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- Mock of X's likes timeline for exercising src/content.js without touching a real account.
-     Serve test/ with any static server and open /i/history/likes/ — see README. -->
+     Serve test/ with any static server and open /i/history/likes/ — see CONTRIBUTING.md. -->
 <html>
 <head>
 <meta charset="utf-8">
@@ -35,13 +35,18 @@
   const TOTAL = +(params.get('total') || 25);
   const FAIL_AFTER = +(params.get('failAfter') || Infinity); // simulate rate-limit after N unlikes
   const GHOST_EVERY = +(params.get('ghostEvery') || 0);
+  const LOAD_FAIL = +(params.get('loadFail') || 0); // timeline renders nothing on the first N page loads
   const PAGE = 10;
+  const loads = +(sessionStorage.getItem('mock:loads') || 0) + 1;
+  sessionStorage.setItem('mock:loads', loads);
+  const broken = loads <= LOAD_FAIL;
   const stats = { unlikes: 0, likes: 0, rejected: 0 };
   let rendered = 0;
   // Unliked tweets disappear from the list on reload, like on X.
   const gone = new Set(JSON.parse(sessionStorage.getItem('mock:gone') || '[]'));
   const forget = (i) => { gone.add(i); sessionStorage.setItem('mock:gone', JSON.stringify([...gone])); };
-  const log = () => (document.getElementById('log').textContent = JSON.stringify(stats));
+  let state = '';
+  const log = () => (document.getElementById('log').textContent = `${JSON.stringify(stats)} load ${loads} ${state}`);
 
   function tweet(i) {
     const ghost = GHOST_EVERY && i % GHOST_EVERY === 0;
@@ -64,6 +69,7 @@
 
   function more() {
     const tl = document.getElementById('tl');
+    if (broken) return void (tl.textContent = 'Something went wrong. Try reloading.');
     const spin = document.createElement('div');
     spin.setAttribute('role', 'progressbar');
     spin.textContent = 'loading…';
@@ -71,6 +77,7 @@
     setTimeout(() => {
       spin.remove();
       for (let n = 0; n < PAGE && rendered < TOTAL; ) if (!gone.has(++rendered)) { tl.append(tweet(rendered)); n++; }
+      if (!tl.querySelector('article')) tl.innerHTML = '<div data-testid="emptyState">You don’t have any likes yet</div>';
     }, 400);
   }
   more();
@@ -82,5 +89,16 @@
   log();
 </script>
 <script src="/content.js"></script>
+<script>
+  // Show the content script's run state next to the mock server's counters.
+  setInterval(async () => {
+    const s = await send({ type: 'state' });
+    state = `| ${s.run.phase} ${s.run.count} ${s.run.message}`;
+    log();
+  }, 500);
+  if (params.has('autostart') && !sessionStorage.getItem('unlikely:run') && loads === 1) {
+    send({ type: 'start', settings: { speed: 'fast', ghosts: params.has('ghosts') } });
+  }
+</script>
 </body>
 </html>
