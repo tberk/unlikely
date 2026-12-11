@@ -36,6 +36,7 @@
   const FAIL_AFTER = +(params.get('failAfter') || Infinity); // simulate rate-limit after N unlikes
   const GHOST_EVERY = +(params.get('ghostEvery') || 0);
   const LOAD_FAIL = +(params.get('loadFail') || 0); // timeline renders nothing on the first N page loads
+  const STUCK_EVERY = +(params.get('stuckEvery') || 0); // every Nth tweet can never be unliked
   const PAGE = 10;
   const loads = +(sessionStorage.getItem('mock:loads') || 0) + 1;
   sessionStorage.setItem('mock:loads', loads);
@@ -58,7 +59,7 @@
     b.onclick = () => {
       const wasLiked = b.dataset.testid === 'unlike';
       b.dataset.testid = wasLiked ? 'like' : 'unlike'; // optimistic flip, like X
-      if (wasLiked && stats.unlikes >= FAIL_AFTER) {
+      if (wasLiked && (stats.unlikes >= FAIL_AFTER || (STUCK_EVERY && i % STUCK_EVERY === 0))) {
         stats.rejected++;
         setTimeout(() => (b.dataset.testid = 'unlike'), 300); // server rejects -> snap back
       } else if (wasLiked) { stats.unlikes++; forget(i); } else { stats.likes++; gone.delete(i); }

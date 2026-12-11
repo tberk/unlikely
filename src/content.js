@@ -9,11 +9,13 @@
   const DEFAULTS = { speed: 'fast', limit: 0, ghosts: false };
   const RUN_KEY = 'unlikely:run';
   const DONE_KEY = 'unlikely:done';
+  const FAILS_KEY = 'unlikely:fails';
   const COOLDOWN_MIN = 2 * 60_000;
   const COOLDOWN_MAX = 30 * 60_000;
   const FAILS_BEFORE_COOLDOWN = 3;
   const BOTTOM_CHECKS = 5; // consecutive "at bottom, nothing to do" checks before reloading
   const MAX_EMPTY_RELOADS = 2; // reloads in a row that removed nothing => finished
+  const MAX_TWEET_FAILS = 3; // failed attempts on one tweet before it's left alone
   const MAX_LOAD_FAILS = 3; // reloads in a row where the timeline never rendered => give up
   const RATE_LIMIT_RE = /limit|try again|too many|something went wrong/i;
 
@@ -28,6 +30,10 @@
   let removedSinceLoad = 0;
   let failed = new WeakSet(); // buttons that didn't flip; retried after a cooldown
   const handled = new Set(loadJSON(DONE_KEY, [])); // tweet ids we unliked (guards ghost mode)
+  // Failed attempts per tweet id. Attempts on the same tweet are always a
+  // cooldown or a reload apart, so one that keeps failing is given up on.
+  const failCount = new Map(loadJSON(FAILS_KEY, []));
+  const stuck = (id) => failCount.get(id) >= MAX_TWEET_FAILS;
 
   function idleRun() {
     return { running: false, phase: 'idle', message: '', count: 0, cooldownUntil: 0, emptyReloads: 0, loadFails: 0 };
@@ -53,6 +59,12 @@
     handled.add(id);
     try {
       sessionStorage.setItem(DONE_KEY, JSON.stringify([...handled].slice(-5000)));
+    } catch { }
+  }
+
+  function saveFails() {
+    try {
+      sessionStorage.setItem(FAILS_KEY, JSON.stringify([...failCount]));
     } catch { }
   }
 
@@ -95,15 +107,27 @@
 
   function nextTarget() {
     const selector = settings.ghosts ? '[data-testid="unlike"], [data-testid="like"]' : '[data-testid="unlike"]';
+    let retry = null;
     for (const btn of column().querySelectorAll(selector)) {
       if (failed.has(btn)) continue;
       const id = tweetId(btn);
-      if (testid(btn) === 'unlike') return { btn, id, ghost: false };
+      if (stuck(id)) continue;
       // Ghost like: listed on the likes page but the heart shows as not liked.
       // Only touch it when we can identify the tweet and haven't unliked it ourselves.
-      if (id && !handled.has(id)) return { btn, id, ghost: true };
+      const ghost = testid(btn) !== 'unlike';
+      if (ghost && (!id || handled.has(id))) continue;
+      const target = { btn, id, ghost };
+      // Tweets that failed before wait until the fresh ones are through, so a
+      // few bad tweets at the top of the list can't hold up the rest.
+      if (!failCount.has(id)) return target;
+      retry ??= target;
     }
-    return null;
+    return retry;
+  }
+
+  // True if we know likes are still there: ones we gave up on, or a liked heart on the page.
+  function leftovers() {
+    return [...failCount.keys()].some(stuck) || !!column().querySelector('[data-testid="unlike"]');
   }
 
   // What X actually rendered: 'tweets', its own 'empty' state, or nothing at
@@ -194,11 +218,17 @@
         cooldown = COOLDOWN_MIN;
         removedSinceLoad++;
         markHandled(target.id);
+        if (failCount.delete(target.id)) saveFails();
         update({ count: run.count + 1 });
         bumpTotal();
       } else {
         failed.add(target.btn);
-        fails++;
+        if (target.id) {
+          failCount.set(target.id, (failCount.get(target.id) ?? 0) + 1);
+          saveFails();
+        }
+        // A tweet we've just given up on says nothing new about rate limits.
+        if (!stuck(target.id)) fails++;
         if (fails >= FAILS_BEFORE_COOLDOWN || rateLimitToast()) {
           update({
             phase: 'cooldown',
@@ -243,7 +273,10 @@
     }
 
     const emptyReloads = removedSinceLoad === 0 ? run.emptyReloads + 1 : 0;
-    if (emptyReloads >= MAX_EMPTY_RELOADS) return finish('All done — no more likes found.');
+    if (emptyReloads >= MAX_EMPTY_RELOADS) {
+      if (leftovers()) return finish('Finished, but some likes couldn’t be removed. Try again later.');
+      return finish('All done — no more likes found.');
+    }
     update({ phase: 'reloading', message: 'Reloading to fetch more likes…', emptyReloads, loadFails: 0 });
     location.reload();
   }
@@ -259,6 +292,8 @@
     run = { ...idleRun(), running: true, phase: 'working', message: 'Starting…' };
     removedSinceLoad = 0;
     failed = new WeakSet();
+    failCount.clear();
+    saveFails();
     update({});
     loop(++token);
     return { ok: true };

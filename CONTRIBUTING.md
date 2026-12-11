@@ -28,6 +28,7 @@ store/               Web Store listing copy, screenshots and promo tiles
 - Scrolls to load more. When X's timeline stops loading, it reloads the page to get a fresh list and carries on. It's done when X shows its empty state, or after two reloads in a row with tweets on the page but nothing left to unlike.
 - If the timeline renders nothing at all after a reload (X failed to load it, usually rate limiting), that doesn't count as done: it pauses and reloads, and stops with a "not showing your likes" message after 3 such loads in a row.
 - After 3 failed unlikes in a row (or an X error toast), it pauses for 2 minutes, then 4, 8, … up to 30 minutes, and resumes on its own.
+- Tweets that failed are retried only after the untried ones. A tweet that fails 3 times is left alone for the rest of the run, and the run ends with "some likes couldn't be removed" instead of "All done".
 - Stops by itself if you navigate away from the likes page.
 - Run state lives in `sessionStorage`, so a run survives the reloads it triggers.
 
@@ -54,6 +55,7 @@ Query params:
 | `total` | Number of tweets. |
 | `ghostEvery` | Every Nth tweet is a ghost like. |
 | `failAfter` | The server rejects unlikes after N, to test the rate-limit cooldown. |
+| `stuckEvery` | Every Nth tweet can never be unliked, to test giving up on a tweet. |
 | `loadFail` | The timeline renders nothing on the first N page loads, to test load failures. |
 | `autostart` | Start a run on the first load, without the console. Add `ghosts` to turn ghost mode on. |
 
