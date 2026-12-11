@@ -55,6 +55,7 @@ Query params:
 | `total` | Number of tweets. |
 | `ghostEvery` | Every Nth tweet is a ghost like. |
 | `failAfter` | The server rejects unlikes after N, to test the rate-limit cooldown. |
+| `toast` | Rejected unlikes also show an X-style error toast, which should start the cooldown at once. |
 | `stuckEvery` | Every Nth tweet can never be unliked, to test giving up on a tweet. |
 | `loadFail` | The timeline renders nothing on the first N page loads, to test load failures. |
 | `autostart` | Start a run on the first load, without the console. Add `ghosts` to turn ghost mode on. |

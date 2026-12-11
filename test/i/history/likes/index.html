@@ -62,10 +62,20 @@
       if (wasLiked && (stats.unlikes >= FAIL_AFTER || (STUCK_EVERY && i % STUCK_EVERY === 0))) {
         stats.rejected++;
         setTimeout(() => (b.dataset.testid = 'unlike'), 300); // server rejects -> snap back
+        if (params.has('toast')) toast();
       } else if (wasLiked) { stats.unlikes++; forget(i); } else { stats.likes++; gone.delete(i); }
       log();
     };
     return a;
+  }
+
+  // X's error toast, in a language the content script can't be expected to read.
+  function toast() {
+    const t = document.createElement('div');
+    t.setAttribute('data-testid', 'toast');
+    t.textContent = 'Bir şeyler ters gitti, lütfen daha sonra tekrar dene.';
+    document.body.append(t);
+    setTimeout(() => t.remove(), 4000);
   }
 
   function more() {

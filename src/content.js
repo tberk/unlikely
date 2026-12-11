@@ -17,7 +17,6 @@
   const MAX_EMPTY_RELOADS = 2; // reloads in a row that removed nothing => finished
   const MAX_TWEET_FAILS = 3; // failed attempts on one tweet before it's left alone
   const MAX_LOAD_FAILS = 3; // reloads in a row where the timeline never rendered => give up
-  const RATE_LIMIT_RE = /limit|try again|too many|something went wrong/i;
 
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const jitter = (ms) => Math.round(ms * (0.75 + Math.random() * 0.5));
@@ -148,9 +147,10 @@
     return !!column().querySelector('[role="progressbar"]');
   }
 
-  function rateLimitToast() {
-    const toast = document.querySelector('[data-testid="toast"]');
-    return !!toast && RATE_LIMIT_RE.test(toast.textContent || '');
+  // X only shows a toast during a run when something went wrong, so one that's
+  // up right after a failed unlike is treated as a rate limit in any language.
+  function errorToast() {
+    return !!document.querySelector('[data-testid="toast"]');
   }
 
   // Click and confirm the heart actually flipped (and didn't snap back,
@@ -229,7 +229,7 @@
         }
         // A tweet we've just given up on says nothing new about rate limits.
         if (!stuck(target.id)) fails++;
-        if (fails >= FAILS_BEFORE_COOLDOWN || rateLimitToast()) {
+        if (fails >= FAILS_BEFORE_COOLDOWN || errorToast()) {
           update({
             phase: 'cooldown',
             message: 'X is rate-limiting. Pausing…',
