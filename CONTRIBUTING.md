@@ -93,7 +93,7 @@ When you change English text, update every other locale and listing too. Otherwi
 ## Releasing
 
 1. Bump `version` in `manifest.json`, and run `python3 scripts/check_locales.py`.
-2. `./scripts/package.sh` builds `dist/unlikely-<version>.zip` (manifest, `src/`, `icons/` only).
+2. `./scripts/package.sh` builds `dist/unlikely-<version>.zip` (manifest, `_locales/`, `src/`, `icons/` only).
 3. Upload the zip in the Chrome Web Store developer dashboard. Listing text, permission justifications and privacy answers are in [store/LISTING.md](store/LISTING.md).
 4. Attach the same zip to the GitHub release: `gh release upload v<version> dist/unlikely-<version>.zip`.
 5. If the popup changed, re-render the screenshots with `./store/render.sh` (needs Chrome or Edge).
