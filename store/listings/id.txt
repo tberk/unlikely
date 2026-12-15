@@ -20,7 +20,7 @@ PRIVAT SEJAK AWAL
 • Tanpa login, tanpa kunci API X, tanpa kata sandi. Bekerja di tab browser kamu sendiri dengan sesi yang sudah kamu punya.
 • Tanpa pengumpulan data, tanpa analitik, tanpa pelacakan, tanpa iklan. Tidak ada yang dikirim ke server mana pun.
 • Hanya berjalan di x.com dan twitter.com.
-• Gratis dan open source. Baca kodenya atau laporkan masalah di GitHub: https://github.com/tberk/unlikely
+• Open source. Baca kodenya atau laporkan masalah di GitHub: https://github.com/tberk/unlikely
 
 PERTANYAAN UMUM
 Bagaimana cara menghapus semua suka Twitter / X sekaligus?

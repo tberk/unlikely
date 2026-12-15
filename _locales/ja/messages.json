@@ -1,6 +1,6 @@
 {
   "extName": { "message": "Unlikely：X（Twitter）のいいねを一括削除・全ツイートのいいねを取り消し" },
-  "extDescription": { "message": "X（Twitter）のいいねをワンクリックで一括削除。これまでのいいねをすべて自動で取り消します。無料・オープンソース・ログイン不要・データ収集なし。" },
+  "extDescription": { "message": "X（Twitter）のいいねをワンクリックで一括削除。これまでのいいねをすべて自動で取り消します。オープンソース・ログイン不要・データ収集なし。" },
 
   "totalTitle": { "message": "これまでに取り消したいいねの数" },
   "totalAllTime": {

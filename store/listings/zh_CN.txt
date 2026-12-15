@@ -20,7 +20,7 @@ Unlikely 可以自动取消你在 X（推特）上的所有喜欢（点赞）。
 • 无需登录，无需 X API 密钥，无需密码。它直接在你自己的浏览器标签页里运行，使用你已有的登录状态。
 • 不收集数据，没有统计分析，没有跟踪，没有广告。不会向任何服务器发送任何内容。
 • 只在 x.com 和 twitter.com 上运行。
-• 免费开源。可以在 GitHub 上查看代码或反馈问题：https://github.com/tberk/unlikely
+• 开源。可以在 GitHub 上查看代码或反馈问题：https://github.com/tberk/unlikely
 
 常见问题
 如何一次性删除推特 / X 上的所有喜欢？

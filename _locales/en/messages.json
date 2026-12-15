@@ -4,7 +4,7 @@
     "description": "Store title, max 75 characters. Keep 'Unlikely' as is. Phrase the rest the way people in this language search for removing their X / Twitter likes."
   },
   "extDescription": {
-    "message": "Mass unlike tweets and remove all your likes on X (Twitter) in one click. Free, open source, no login, no data collected.",
+    "message": "Mass unlike tweets and remove all your likes on X (Twitter) in one click. Open source, no login, no data collected.",
     "description": "Store summary, max 132 characters."
   },
 

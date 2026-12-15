@@ -20,7 +20,7 @@ PRIVADO POR DISEÑO
 • Sin iniciar sesión, sin clave de la API de X y sin contraseña. Funciona en tu propia pestaña del navegador con la sesión que ya tienes abierta.
 • Sin recopilación de datos, sin analíticas, sin rastreo y sin anuncios. No se envía nada a ningún servidor.
 • Solo funciona en x.com y twitter.com.
-• Gratis y de código abierto. Lee el código o informa de un problema en GitHub: https://github.com/tberk/unlikely
+• De código abierto. Lee el código o informa de un problema en GitHub: https://github.com/tberk/unlikely
 
 PREGUNTAS FRECUENTES
 ¿Cómo elimino todos mis me gusta de Twitter / X de una vez?

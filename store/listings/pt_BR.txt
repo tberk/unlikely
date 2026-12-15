@@ -20,7 +20,7 @@ PRIVACIDADE EM PRIMEIRO LUGAR
 • Sem login, sem chave da API do X e sem senha. Funciona na sua própria aba do navegador, com a sessão que você já tem.
 • Sem coleta de dados, sem análises, sem rastreamento e sem anúncios. Nada é enviado para nenhum servidor.
 • Funciona só no x.com e no twitter.com.
-• Grátis e de código aberto. Leia o código ou relate um problema no GitHub: https://github.com/tberk/unlikely
+• De código aberto. Leia o código ou relate um problema no GitHub: https://github.com/tberk/unlikely
 
 PERGUNTAS FREQUENTES
 Como apago todas as minhas curtidas do Twitter / X de uma vez?

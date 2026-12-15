@@ -20,7 +20,7 @@ CONFIDENTIEL PAR CONCEPTION
 • Pas de connexion, pas de clé d’API X, pas de mot de passe. Il fonctionne dans votre propre onglet, avec la session que vous avez déjà ouverte.
 • Aucune collecte de données, aucune statistique, aucun pistage, aucune publicité. Rien n’est envoyé à un serveur.
 • Ne s’exécute que sur x.com et twitter.com.
-• Gratuit et open source. Lisez le code ou signalez un problème sur GitHub : https://github.com/tberk/unlikely
+• Open source. Lisez le code ou signalez un problème sur GitHub : https://github.com/tberk/unlikely
 
 FAQ
 Comment supprimer tous mes J’aime sur Twitter / X d’un coup ?

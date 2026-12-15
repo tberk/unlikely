@@ -10,11 +10,13 @@ Everything to paste into the developer dashboard. The store title and summary co
 Unlikely: Unlike All Tweets & Delete X (Twitter) Likes in Bulk
 ```
 
-**Summary** (`extDescription`, 121/132 chars)
+**Summary** (`extDescription`, 115/132 chars)
 
 ```
-Mass unlike tweets and remove all your likes on X (Twitter) in one click. Free, open source, no login, no data collected.
+Mass unlike tweets and remove all your likes on X (Twitter) in one click. Open source, no login, no data collected.
 ```
+
+**Wording:** no promotional or status words in any listing text or image, in any language: free, new, best, #1, recommended, premium and the like. Version 1.2.0 was rejected ("Red Nickel") for a "Free" badge on a screenshot.
 
 **Description:** one file per language in [listings/](listings/), plain text, paste as is. See [listings/README.md](listings/README.md).
 

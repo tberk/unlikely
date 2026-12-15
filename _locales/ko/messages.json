@@ -1,6 +1,6 @@
 {
   "extName": { "message": "Unlikely: X(트위터) 마음에 들어요 일괄 취소 · 좋아요 전체 삭제" },
-  "extDescription": { "message": "X(트위터)에서 누른 마음에 들어요(좋아요)를 클릭 한 번으로 모두 취소합니다. 무료, 오픈 소스, 로그인 불필요, 데이터 수집 없음." },
+  "extDescription": { "message": "X(트위터)에서 누른 마음에 들어요(좋아요)를 클릭 한 번으로 모두 취소합니다. 오픈 소스, 로그인 불필요, 데이터 수집 없음." },
 
   "totalTitle": { "message": "지금까지 취소한 마음에 들어요" },
   "totalAllTime": {

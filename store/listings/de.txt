@@ -20,7 +20,7 @@ DATENSCHUTZ VON ANFANG AN
 • Kein Login, kein X-API-Schlüssel, kein Passwort. Unlikely arbeitet in deinem eigenen Browser-Tab mit der Sitzung, die du ohnehin schon hast.
 • Keine Datenerfassung, keine Analyse, kein Tracking, keine Werbung. Es wird nichts an irgendeinen Server gesendet.
 • Läuft nur auf x.com und twitter.com.
-• Kostenlos und Open Source. Lies den Code oder melde ein Problem auf GitHub: https://github.com/tberk/unlikely
+• Open Source. Lies den Code oder melde ein Problem auf GitHub: https://github.com/tberk/unlikely
 
 HÄUFIGE FRAGEN
 Wie lösche ich alle meine Likes auf Twitter / X auf einmal?

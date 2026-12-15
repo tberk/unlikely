@@ -20,7 +20,7 @@ GİZLİLİK ÖNCELİKLİ
 • Giriş yok, X API anahtarı yok, şifre yok. Zaten açık olan oturumunla, kendi tarayıcı sekmende çalışır.
 • Veri toplama, analiz, takip ya da reklam yok. Hiçbir sunucuya hiçbir şey gönderilmez.
 • Yalnızca x.com ve twitter.com’da çalışır.
-• Ücretsiz ve açık kaynak. Kodu oku ya da GitHub’da sorun bildir: https://github.com/tberk/unlikely
+• Açık kaynak. Kodu oku ya da GitHub’da sorun bildir: https://github.com/tberk/unlikely
 
 SIK SORULAN SORULAR
 Twitter / X’teki tüm beğenilerimi tek seferde nasıl silerim?

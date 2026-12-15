@@ -1,6 +1,6 @@
 {
   "extName": { "message": "Unlikely：一键批量取消 X（推特 Twitter）点赞，删除全部喜欢" },
-  "extDescription": { "message": "一键批量取消 X（推特）上的所有喜欢（点赞），清空你的喜欢列表。免费开源，无需登录，不收集任何数据。" },
+  "extDescription": { "message": "一键批量取消 X（推特）上的所有喜欢（点赞），清空你的喜欢列表。开源，无需登录，不收集任何数据。" },
 
   "totalTitle": { "message": "累计已取消的喜欢" },
   "totalAllTime": {

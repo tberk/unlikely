@@ -7,7 +7,7 @@
 
 A tiny Chrome (and any Chromium browser) extension that removes all your likes on X (Twitter). Open your likes page, press **Start**, walk away.
 
-Free, open source, no login, no data collected. See the [privacy policy](PRIVACY.md).
+Open source, no login, no data collected. See the [privacy policy](PRIVACY.md).
 
 <img src="icons/icon128.png" width="64" alt="Unlikely icon" />
 

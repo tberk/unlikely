@@ -20,7 +20,7 @@ PRIVATE BY DESIGN
 • No login, no X API key, no password. It works in your own browser tab using the session you already have.
 • No data collection, no analytics, no tracking, no ads. Nothing is sent to any server.
 • Runs only on x.com and twitter.com.
-• Free and open source. Read the code or report an issue on GitHub: https://github.com/tberk/unlikely
+• Open source. Read the code or report an issue on GitHub: https://github.com/tberk/unlikely
 
 FAQ
 How do I delete all my likes on Twitter / X at once?

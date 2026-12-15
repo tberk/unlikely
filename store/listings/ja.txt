@@ -20,7 +20,7 @@ Unlikely は、X（Twitter）のいいねを自動ですべて取り消す拡張
 • ログイン、X の API キー、パスワードは一切不要。すでにログインしているご自身のブラウザのタブ上で動作します。
 • データ収集、アクセス解析、トラッキング、広告は一切ありません。どのサーバーにも何も送信しません。
 • 動作するのは x.com と twitter.com だけです。
-• 無料のオープンソースです。コードの確認や不具合の報告は GitHub で：https://github.com/tberk/unlikely
+• オープンソースです。コードの確認や不具合の報告は GitHub で：https://github.com/tberk/unlikely
 
 よくある質問
 Twitter / X のいいねを一度に全部削除するには？
